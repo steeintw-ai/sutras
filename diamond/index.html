@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<title>金剛經白話對照</title>
+<meta name="description" content="金剛經（金剛般若波羅蜜經），CBETA 原文與白話逐段左右對照。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 60%22%3E%3Cpath d=%22M0 60C0 36 18 20 36 6 54 20 72 36 72 60Z%22 fill=%22%231f6b5e%22/%3E%3Cpath d=%22M9 60C10 41 23 27 36 17 49 27 62 41 63 60Z%22 fill=%22%23ad1238%22/%3E%3Cpath d=%22M20 60C21 48 28 39 36 32 44 39 51 48 52 60Z%22 fill=%22%23ffe9b0%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@400;700;900&display=swap">
+<style>
+
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1712);--ink:light-dark(#1c1a17,#ece4d6);--soft:light-dark(#6b645a,#a99f8f);--line:light-dark(#e6e0d4,#3a332a);
+--gold:light-dark(#f2b632,#6b4a12);--gold2:light-dark(#dc9c17,#573b0d);--goldink:light-dark(#2a1c02,#ffe9bd);--red:light-dark(#ad1238,#ff8fa6);--redbg:light-dark(#ad1238,#8e1330);--hit:light-dark(#ffe28a,#7a5a00);--f1:linear-gradient(90deg,light-dark(#fff3cf,#8a6420),light-dark(#ffe6a3,#7a5516));--f2:linear-gradient(90deg,light-dark(#f3cf74,#5e410f),light-dark(#ffe9b0,#7a5718));--mount:light-dark(#24584f,#1d463f);--z:18px}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#fff;--ink:#1c1a17;--soft:#6b645a;--line:#e6e0d4;--gold:#f2b632;--gold2:#dc9c17;--goldink:#2a1c02;--red:#ad1238;--redbg:#ad1238;--hit:#ffe28a;--f1:linear-gradient(90deg,#fff3cf,#ffe6a3);--f2:linear-gradient(90deg,#f3cf74,#ffe9b0);--mount:#24584f}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans TC',system-ui,'PingFang TC','Microsoft JhengHei',sans-serif;overflow-x:clip}
+h1,h2,.fold,.s{font-family:'Noto Serif TC','Songti TC','PMingLiU',serif}
+button,select,input{font:inherit;font-size:16px;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:0 12px}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+/* 摺頁經本 */
+header{background:var(--gold);color:var(--goldink);padding-top:clamp(20px,2.6vw,36px)}
+header .in{display:grid;grid-template-columns:minmax(200px,17em) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:center;padding-bottom:20px}
+@media(max-width:900px){header .in{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.1;margin:0;font-weight:900}
+header p{margin:6px 0 0;max-width:46em}header .up{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700}
+#book{display:flex;filter:drop-shadow(0 10px 8px rgb(80 45 0/.28))}
+.fold{flex:1;display:flex;align-items:flex-start;justify-content:center;min-height:clamp(190px,20vw,236px);padding:20px 0;border:0;border-radius:0;font-size:clamp(17px,1.9vw,23px);font-weight:700;letter-spacing:.12em;color:var(--goldink);background:var(--f1)}
+.fold:nth-child(even){background:var(--f2);transform:translateY(7px)}
+.fold .w{display:inline-block;writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;height:max-content;text-align:left;white-space:nowrap}
+.fold small{margin-top:.9em;display:inline-block;font-size:.66em;font-weight:400;letter-spacing:.1em}
+.fold[aria-current=true]{background:var(--redbg);color:#fff}
+.fold:focus-visible{z-index:1;position:relative}
+/* 工具列 */
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+#bar .in{display:flex;gap:8px;padding-block:8px}
+#vol{flex:0 0 auto}#sec{flex:1 1 200px;max-width:340px;text-overflow:ellipsis}
+.seg{display:flex}.seg button{border-radius:0;margin-left:-1px;white-space:nowrap}.seg button:first-child{border-radius:6px 0 0 6px;margin:0}.seg button:last-child{border-radius:0 6px 6px 0}
+.seg button[aria-pressed=true]{background:var(--redbg);border-color:var(--redbg);color:#fff}
+#more{display:none;margin-left:auto;white-space:nowrap}
+#tools{display:flex;gap:8px;flex:1 1 auto;justify-content:flex-end}
+#find{display:flex;flex:0 1 230px}#q{width:100%;border-radius:6px 0 0 6px}#find button{border-radius:0 6px 6px 0;margin-left:-1px;white-space:nowrap}
+#res{border-bottom:1px solid var(--line);padding-block:16px}#res ol{list-style:none;margin:12px 0 0;padding:0;max-height:55vh;overflow:auto}
+#res li button{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 4px;line-height:1.6}
+#res li b{color:var(--red);margin-right:.6em}mark{background:var(--hit);color:inherit;border-radius:2px}
+#res .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+/* 經文 */
+main{padding-block:clamp(20px,3vw,40px) 40px}
+.row{display:grid;grid-template-columns:calc(var(--z)*2.6) minmax(0,1fr) minmax(0,1fr);gap:0 clamp(16px,2.6vw,40px);padding-block:1.15em;border-top:1px solid var(--line);font-size:var(--z)}
+.row:first-child{border-top:0}
+.n{grid-column:1;grid-row:1;color:var(--soft);font-size:13px;line-height:1;padding-top:.75em;text-align:right;font-variant-numeric:tabular-nums}
+.s,.t{line-height:1.9;overflow-wrap:anywhere;margin:0}.t{line-height:1.85}
+.cols{font-size:15px;font-weight:700;color:var(--red);border-top:2px solid var(--gold);border-bottom:1px solid var(--line);padding-block:.5em}.cols .s{font-family:inherit}.only-t .cols,.only-s .cols{max-width:calc(var(--z)*40 + 5em);margin:auto}
+.k-head,.k-juan_open{font-weight:700;font-size:calc(var(--z)*1.12)}.k-byline{color:var(--soft)}.k-byline .s,.k-byline .t{font-size:.9em}
+.v{grid-column:2/-1;grid-row:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(16px,2.6vw,40px)}
+.d{grid-column:2/-1;grid-row:1}.d>.t{margin-bottom:1em;color:var(--soft);font-size:.9em}.d ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:.35em 1.4em;font-family:'Noto Serif TC','Songti TC',serif;line-height:1.7}
+.d small{font-family:'Noto Sans TC',sans-serif;color:var(--soft);font-size:max(13px,.72em)}
+.only-t .s,.only-s .t{display:none}.only-t .row,.only-s .row{grid-template-columns:calc(var(--z)*2.6) minmax(0,40em)}.only-t .v,.only-s .v{grid-template-columns:minmax(0,1fr)}.only-t .d .s,.only-s .d .t{display:block}
+.only-t #rows,.only-s #rows{max-width:calc(var(--z)*40 + 5em);margin:auto}
+.at{animation:at 2.5s}@keyframes at{from{background:var(--hit)}}
+@media(prefers-reduced-motion:reduce){.at{animation:none;outline:2px solid var(--red)}}
+/* 蓮瓣與卷首掛軸 */
+.lotus{height:50px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2272%22 height=%2250%22 viewBox=%220 0 72 50%22%3E%3Cg id=%22b%22%3E%3Cpath d=%22M-36 50C-36 26-18 14 0 3 18 14 36 26 36 50Z%22 fill=%22%231f6b5e%22/%3E%3Cpath d=%22M-29 50C-28 31-14 20 0 11 14 20 28 31 29 50Z%22 fill=%22%237fb69c%22/%3E%3Cpath d=%22M36 50C36 26 54 14 72 3 90 14 108 26 108 50Z%22 fill=%22%231f6b5e%22/%3E%3Cpath d=%22M43 50C44 31 58 20 72 11 86 20 100 31 101 50Z%22 fill=%22%237fb69c%22/%3E%3C/g%3E%3Cpath d=%22M3 50C4 32 20 20 36 9 52 20 68 32 69 50Z%22 fill=%22%23ad1238%22/%3E%3Cpath d=%22M9 50C11 35 23 25 36 16 49 25 61 35 63 50Z%22 fill=%22%23e9859a%22/%3E%3Cpath d=%22M15 50C17 39 26 31 36 24 46 31 55 39 57 50Z%22 fill=%22%23fff1e6%22/%3E%3Cpath d=%22M27 50C27 43 31 38 36 34 41 38 45 43 45 50Z%22 fill=%22%23ad1238%22/%3E%3C/svg%3E") repeat-x center bottom/72px 50px}
+main+.lotus{margin-top:28px}
+#open{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;padding-bottom:clamp(28px,4vw,52px)}
+#open h2{font-size:clamp(34px,4.6vw,56px);line-height:1.15;font-weight:900;margin:0}#open h2 span{color:var(--red);margin-right:.35em}
+#open .sum{font-size:max(17px,var(--z));line-height:1.85;margin:.7em 0 0;max-width:36em}
+.pic{--h:clamp(360px,64vh,600px);margin:0;width:fit-content}.pic button{display:block;position:relative;border:0;border-radius:0;height:auto;padding:26px 13px;background:var(--mount);box-shadow:inset 0 0 0 3px var(--mount),inset 0 0 0 4px #d9ad4c,0 12px 22px -8px rgb(40 20 0/.45);cursor:zoom-in}
+.pic button:before,.pic button:after{content:"";position:absolute;left:-11px;right:-11px;height:11px;border-radius:5px;background:linear-gradient(90deg,#d9ad4c 10px,#5b2413 10px calc(100% - 10px),#d9ad4c calc(100% - 10px))}
+.pic button:before{top:-6px}.pic button:after{bottom:-6px}
+.pic img{display:block;height:var(--h);width:calc(var(--h)*var(--r));max-width:none;object-fit:cover}
+.pic figcaption{font-size:14px;line-height:1.55;color:var(--soft);margin-top:18px;width:0;min-width:100%}.pic figcaption b{color:var(--ink);display:block;font-size:16px}
+.wide .pic{width:auto}#open.wide{grid-template-columns:minmax(0,1fr)}.wide .pic button{width:100%;padding:13px 26px}.wide .pic img{width:100%;height:auto}
+.wide .pic button:before,.wide .pic button:after{top:-9px;bottom:-9px;width:11px;height:auto;background:linear-gradient(#d9ad4c 10px,#5b2413 10px calc(100% - 10px),#d9ad4c calc(100% - 10px))}.wide .pic button:before{left:-6px;right:auto}.wide .pic button:after{right:-6px;left:auto}
+#toc{list-style:none;margin:1.3em 0 0;padding:0;columns:11em;column-gap:28px}#toc li{break-inside:avoid}
+#toc button{width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 2px;line-height:1.5}
+.inset{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:end;margin:22px 0 40px calc(var(--z)*2.6 + clamp(16px,2.6vw,40px))}.inset{--h:clamp(300px,50vh,460px)}.inset figcaption{width:auto;min-width:0}
+.end{display:block;width:min(230px,56vw);margin:44px auto 0}
+dialog{border:0;padding:0;width:min(94vw,900px);max-height:94dvh;background:#17130f;color:#f3e9d8;overflow:auto}dialog::backdrop{background:rgb(0 0 0/.78)}
+dialog img{display:block;margin:auto;max-width:100%;height:auto}dialog p{margin:0;padding:14px 18px 20px;line-height:1.6}dialog button{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;z-index:1;color:#1c1a17;background:#fff;border-color:#fff}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px}.nav button{padding-inline:20px;min-height:52px}.nav #next{background:var(--redbg);border-color:var(--redbg);color:#fff;margin-left:auto}
+.nav [hidden],[hidden]{display:none!important}
+footer{background:var(--gold);color:var(--goldink);padding-block:28px;font-size:15px}footer p{max-width:62em;margin:0 0 .6em}footer h2{font-size:20px;margin:0 0 .5em}footer a{color:inherit}footer h3{font-size:17px;margin:1.5em 0 .4em}footer blockquote{margin:0 0 .8em;padding:14px 18px;border:1px solid currentColor;max-width:62em}footer ol{margin:0;padding-left:1.4em}footer li+li{margin-top:.35em}footer dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3em 1.2em;margin:0;max-width:62em}footer dt{font-weight:700}footer dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:1020px){#more{display:block}#tools{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:4px max(16px,3vw) 12px;flex-wrap:wrap;justify-content:flex-start}#bar.open #tools{display:flex}#sec{max-width:none}#find{flex:1 1 230px}}
+@media(max-width:820px){.inset{margin-left:0}}
+@media(max-width:640px){.cols .n{display:none}#open{grid-template-columns:minmax(0,1fr)}#open .txt{order:-1}#toc{display:none}.pic{justify-self:center}.pic img{height:auto;width:min(70vw,300px)}.wide .pic img{width:100%}.pic figcaption{max-width:100%}.wide .pic{justify-self:stretch;width:100%}.inset{grid-template-columns:minmax(0,1fr);justify-items:center;gap:0}.row,.only-t .row,.only-s .row{grid-template-columns:minmax(0,1fr);row-gap:.7em}.n{text-align:left;padding:0}.v,.d{grid-column:1;grid-row:2}.v{grid-template-columns:minmax(0,1fr)}.v .t{margin-bottom:.7em}.row>.t{padding-left:.9em;border-left:1px solid var(--gold)}.fold{min-height:176px;letter-spacing:.04em;padding:14px 0}.fold small{font-size:13px;letter-spacing:0}#vol{max-width:7em}#bar .in{gap:6px}}
+.inlong{margin:22px 0 40px calc(var(--z)*2.6 + clamp(16px,2.6vw,40px))}@media(max-width:640px){.inlong{margin-left:0}}
+</style></head><body>
+<header><div class="in"><div><a class="up" href="../">所有經典</a><h1>金剛經</h1><p>原文和白話逐段左右對照，全一卷。點經本的一摺就跳到那一段。</p></div><nav id="book" aria-label="跳到段落"></nav></div><div class="lotus"></div></header>
+<div id="bar"><div class="in">
+<select id="sec" aria-label="跳到段落"></select>
+<button id="more" aria-expanded="false" aria-controls="tools">搜尋與字級</button>
+<div id="tools"><div class="seg" id="mode" role="group" aria-label="顯示方式"><button data-m="both">對照</button><button data-m="t">白話</button><button data-m="s">原文</button></div>
+<div class="seg" role="group" aria-label="字級"><button id="sm" aria-label="縮小字級">字－</button><button id="lg" aria-label="放大字級">字＋</button></div>
+<form id="find" role="search"><input id="q" type="search" placeholder="搜尋全經" aria-label="搜尋全經" autocomplete="off"><button>搜尋</button></form></div>
+</div></div>
+<section id="res" hidden aria-live="polite"><div class="in"><div class="top"><span id="cnt"></span><button id="shut">關閉搜尋</button></div><ol id="hits"></ol></div></section>
+<main class="in"><section id="open"></section><div class="row cols"><div class="n"></div><p class="s">經文原文</p><p class="t">白話</p></div><div id="rows"><p>經文載入中…</p></div><svg class="end" viewBox="-110 -110 220 124" aria-hidden="true"><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#1f6b5e" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-74) scale(0.62)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#1f6b5e" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(74) scale(0.62)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#c43a58" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-58) scale(0.86)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#c43a58" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(58) scale(0.86)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#ad1238" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-38) scale(1)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#ad1238" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(38) scale(1)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#d9607a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-19) scale(1.08)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#d9607a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(19) scale(1.08)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#e9859a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(0) scale(1.12)"/><path d="M-30-1C-16 12 16 12 30-1 14-7-14-7-30-1Z" fill="#d9ad4c"/></svg></main><div class="lotus"></div><dialog id="big" aria-label="放大圖像"><button id="bigx">關閉</button><img id="bigi" alt=""><p id="bigc"></p></dialog>
+<footer><div class="in"><h2>版權與來源</h2>
+<p>原文出自財團法人佛教電子佛典基金會（CBETA）「CBETA 電子佛典集成」所收《金剛般若波羅蜜經》，姚秦 鳩摩羅什譯。原文，以及這裡生成的白話翻譯、大意和段落說明，都採用<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際授權條款</a>。轉載或改作時請保留出處和聲明，並以相同授權釋出。</p>
+<h3>CBETA 電子佛典資料庫使用說明</h3>
+<p>以下照錄 CBETA <a href="https://www.cbeta.org/copyright">版權宣告</a>第一節全文，2026 年 12 月 27 日讀取，最新內容請以該頁為準。</p>
+<blockquote cite="https://www.cbeta.org/copyright"><ol>
+<li><b>非營利使用</b>：本資料庫之使用限定於個人或團體非營利性用途。</li>
+<li><b>再傳播規範</b>：將本資料庫以網路、光碟或其它媒體再傳播、節錄引用及再加工發行時，以不改變實質內容為原則，並需於成品附上本說明及版本資訊，以利使用者查詢相關修訂資訊。</li>
+<li><b>錯誤回報</b>：若發現本資料庫中任何錯誤之處，請與本會聯絡。</li>
+<li><b>免責聲明</b>：若因使用本資料庫所產生之任何損害，本會一概不負任何責任。</li>
+<li><b>核心授權</b>：除下方「二、底本來源與授權分類」中特別註明不適用之文獻外，本資料庫未特別說明處皆採用「Creative Commons 姓名標示-非商業性-相同方式分享 4.0 國際授權條款」釋出。</li></ol></blockquote>
+<p>該頁第二節把《大正新脩大藏經》（大藏出版株式會社 ©）第一冊至第八十五冊列為以創用 CC 條款開放的文獻，並說明超出授權範圍的利用（如商業利用或改作）要逕洽各著作權人或原出版單位。</p>
+<h3>版本資訊</h3>
+<dl><dt>底本</dt><dd>大正新脩大藏經第 8 冊 No. 235，1 卷</dd>
+<dt>電子版</dt><dd>CBETA，XML TEI P5，檔案 T08n0235</dd>
+<dt>檔案日期</dt><dd>2026-10-29 20:32:01 +0800</dd>
+<dt>資料提供</dt><dd>佛教電腦資訊庫功德會提供，CBETA 自行掃瞄辨識，佛教電腦資訊庫功德會提供新式標點，張革豐大德提供新式標點重校，其他</dd>
+<dt>檔頭聲明</dt><dd lang="en">Available for non-commercial use when distributed with this header intact.</dd></dl>
+<h3>這份對照做了哪些處理</h3>
+<p>文字與標點依 CBETA，未更動；行首行末接成段落，校勘註未收錄。偈頌逐句對照，真言依底本的空格分列。</p>
+<p>白話是依原文改作的翻譯，右欄（）內是翻譯時加的簡短說明。像「即非世界」譯成「不是（實有的）世界」，「實有的」三個字是依常見的解讀補上的，原文沒有。選單和目錄用傳統的三十二分，相傳是梁朝昭明太子所分，CBETA 底本沒有分；分名後面的說明和大意是為了方便跳讀而加，不是經文。</p>
+<h3>圖像</h3>
+<p>圖像出自華特斯美術館（The Walters Art Museum）標示 CC0 開放使用的藏品，不受上面的授權限制。這是藏文《般若經》寫本的第一葉，不是金剛經；左邊畫釋迦牟尼佛，右邊畫般若佛母，因為同屬般若經典而選用。開頭那幅是同一葉左邊的局部，畫面沒有改動。<span id="cred"></span></p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),
+F=[["003", "須菩提請問", "一、二分"], ["008", "無住布施", "三至五分"], ["018", "法如渡筏", "六至九分"], ["035", "無住生心", "十至十三分"], ["057", "離一切相", "十四至十六分"], ["069", "究竟無我", "十七、十八分"], ["093", "無法可說", "十九至二十五分"], ["108", "夢幻泡影", "二十六至三十二分"]],
+S={1:"003 一、法會因由：托缽回來，坐下|005 二、善現啟請：須菩提發問|008 三、大乘正宗：度盡眾生，不見有眾生|009 四、妙行無住：不執著地布施|015 五、如理實見：身相不是如來|018 六、正信希有：後世有人信嗎|022 七、無得無說：沒有固定的法|024 八、依法出生：諸佛從這部經來|027 九、一相無相：四種果位|035 十、莊嚴淨土：應無所住而生其心|042 十一、無為福勝：恒河沙數的布施|047 十二、尊重正教：經典所在的地方|048 十三、如法受持：這部經的名字|057 十四、離相寂滅：須菩提流淚|063 十五、持經功德：一天三次捨身|066 十六、能淨業障：被人輕賤的時候|069 十七、究竟無我：再問一次|078 十八、一體同觀：五眼與三心|093 十九、法界通化：福德沒有實體|096 二十、離色離相：圓滿的色身|100 二十一、非說所說：無法可說|103 二十二、無法可得：沒有得到什麼|105 二十三、淨心行善：平等，沒有高下|106 二十四、福智無比：七寶堆成須彌山|107 二十五、化無所化：如來不說度眾生|108 二十六、法身非相：以色見我，以音聲求我|114 二十七、無斷無滅：不說斷滅|116 二十八、不受不貪：不領受福德|119 二十九、威儀寂靜：無所從來，亦無所去|120 三十、一合理相：微塵與世界|123 三十一、知見不生：我見、人見|126 三十二、應化非真：如夢幻泡影|130 真言"},
+A=[["buddha", 700, 966, "釋迦牟尼佛", "西藏，13 世紀", "華特斯美術館，W.856.1", "https://art.thewalters.org/object/W.856.1/", "佛陀托缽回來坐下，須菩提站起來請問：發了求無上正等正覺的心，該怎麼安住，又怎麼降伏自己的心？佛陀說，要度盡一切眾生，心裡卻不執著有眾生可度；要布施，卻不執著布施的相。接著把身相、佛法、果位、佛土、福德和世界一層一層拆開來看，最後以夢、幻、泡、影作結。"]],
+I={"p01-049":["leaf", 1184, 386, "《般若經》寫本第一葉：釋迦牟尼佛與般若佛母", "西藏，13 世紀", "華特斯美術館，W.856.1", "https://art.thewalters.org/object/W.856.1/"]},
+two=n=>String(n).padStart(2,'0'),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+KEY='diamond-reader',mem=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return{}}},st=Object.assign({m:'both',z:18},mem()),
+keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}},cache={};
+let cur=0,term='',quiet=0;
+const load=j=>cache[j]??=fetch(`juan${two(j)}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{delete cache[j];throw e});
+const hl=s=>term?esc(s).split(esc(term)).join(`<mark>${esc(term)}</mark>`):esc(s);
+const pic=(a,c='')=>`<figure class="pic ${c}"><button data-p="${a[0]}" aria-label="放大〈${a[3]}〉"><img src="img/${a[0]}.jpg" style="--r:${(a[1]/a[2]).toFixed(4)}" width="${a[1]}" height="${a[2]}" alt="${a[3]}" ${c?'loading="lazy"':''}></button><figcaption><b>${a[3]}</b>${a[4]}<br>${a[5].split('，')[0]}</figcaption></figure>`;
+const row=(x,i)=>{
+ const n=`<div class="n">${i+1}</div>`,o=`<div class="row k-${esc(x.k.replace(':','-'))}" id="p${x.id}">${n}`;
+ if(x.k==='lg'){const a=x.s.split(/[\n　]+/).filter(Boolean),b=x.t.split('\n');return o+'<div class="v">'+a.map((s,h)=>`<p class="s">${hl(s)}</p><p class="t">${hl(b[h]||'')}</p>`).join('')+'</div></div>'}
+ if(x.k==='p:dharani')return o+`<div class="d"><p class="t">${hl(x.t.replace(/左欄/g,'下方').replace('以上為','以下為'))}</p><ol class="s">${x.s.split(/　+/).map(l=>`<li>${hl(l).replace(/（[^（）]*）/g,m=>`<small>${m}</small>`)}</li>`).join('')}</ol></div></div>`;
+ return o+`<p class="s">${hl(x.s)}</p><p class="t">${hl(x.t)}</p></div>`};
+const top_=()=>{const y=$('bar').offsetHeight+12;for(const e of $('rows').children)if(e.id&&e.getBoundingClientRect().bottom>y)return e.id};
+const goto=(id,flash)=>{const e=$(id);if(!e)return;quiet=Date.now()+600;e.scrollIntoView();if(flash){e.classList.remove('at');void e.offsetWidth;e.classList.add('at')}};
+const syncSec=id=>{const f=F.findLast?.(a=>+a[0]<=+(id||'').slice(4))||F[0];[...$('book').children].forEach(b=>b.setAttribute('aria-current',b.dataset.s===f[0]));const v=+(id||'').slice(4);let p='';for(const o of $('sec').options)if(o.value&&+o.value<=v)p=o.value;$('sec').value=p};
+const open=async(j,id,flash)=>{
+ cur=j;
+ $('sec').innerHTML='<option value="">跳到段落…</option>'+S[j].split('|').map(s=>`<option value="${s.slice(0,3)}">${s.slice(4)}</option>`).join('');
+ const a=A[j-1];$('open').innerHTML=pic(a)+`<div class="txt"><h2>全經大意</h2><p class="sum">${a[7]}</p><ol id="toc">${S[j].split('|').map(s=>`<li><button data-s="${s.slice(0,3)}">${s.slice(4)}</button></li>`).join('')}</ol></div>`;
+ let d;try{d=await load(j)}catch{if(cur===j){$('rows').innerHTML=`<p>經文沒有載入成功，請檢查網路。</p><p><button id="again">再試一次</button></p>`;$('again').onclick=()=>open(j,id,flash)}return}
+ if(cur!==j)return;
+ $('rows').innerHTML=d.map((x,i)=>(I['p'+x.id]?'<div class="wide inlong">'+pic(I['p'+x.id],'long')+'</div>':'')+row(x,i)).join('');
+ st.j=j;st.id=id||'p'+d[0].id;keep();syncSec(st.id);
+ if(id)goto(id,flash)};
+const view=()=>{const id=cur&&top_();document.body.className=st.m==='both'?'':'only-'+st.m;document.documentElement.style.setProperty('--z',st.z+'px');
+ for(const b of $('mode').children)b.setAttribute('aria-pressed',b.dataset.m===st.m);$('sm').disabled=st.z<=15;$('lg').disabled=st.z>=30;keep();if(id&&scrollY>$('bar').offsetTop-5)goto(id)};
+const fold=()=>{$('bar').classList.remove('open');$('more').setAttribute('aria-expanded',false)};
+const search=async()=>{term=$('q').value.trim();if(!term){shut();return}
+ $('res').hidden=false;$('hits').innerHTML='';$('cnt').textContent='搜尋中…';fold();const now=term;let all;
+ try{all=await Promise.all([load(1)])}catch{$('cnt').textContent='經文沒有載入成功，請檢查網路後再搜尋一次。';return}
+ if(term!==now)return;const out=[];
+ all.forEach((d,j)=>d.forEach((x,i)=>{const f=x.t.includes(term)?x.t:x.s.includes(term)?x.s:'';if(!f)return;const a=Math.max(0,f.indexOf(term)-18);out.push(`<li><button data-id="p${x.id}"><b>第 ${i+1} 段</b>${a?'…':''}${hl(f.slice(a,a+70+term.length))}${f.length>a+70+term.length?'…':''}</button></li>`)}));
+ $('cnt').textContent=out.length?`「${term}」出現在 ${out.length} 段`:`全經沒有找到「${term}」，換個詞試試看`;$('hits').innerHTML=out.join('');$('res').scrollIntoView({block:'nearest'});quiet=Date.now()+600;scrollTo(0,$('res').offsetTop-$('bar').offsetHeight)};
+const shut=()=>{term='';$('q').value='';$('res').hidden=true;document.querySelectorAll('#rows mark').forEach(m=>m.replaceWith(m.textContent))};
+$('book').innerHTML=F.map(a=>`<button class="fold" data-s="${a[0]}" aria-label="${a[1]}（${a[2]}）"><span class="w">${a[1]}<small>${a[2]}</small></span></button>`).join('');
+const begin=j=>open(j).then(()=>{quiet=Date.now()+600;scrollTo(0,$('open').getBoundingClientRect().top+scrollY-$('bar').offsetHeight-24)});
+$('book').onclick=e=>{const b=e.target.closest('.fold');if(b)jump(b.dataset.s)};
+
+const jump=v=>{const id=`p${two(cur)}-${v}`;st.id=id;keep();syncSec(id);goto(id,1)};
+$('sec').onchange=e=>{if(e.target.value)jump(e.target.value)};
+document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('button');if(b?.dataset.s)jump(b.dataset.s);if(b?.dataset.p){const a=[...A,...Object.values(I)].find(a=>a[0]===b.dataset.p);$('bigi').src=`img/${a[0]}.jpg`;$('bigi').width=a[1];$('bigi').height=a[2];$('bigi').alt=a[3];$('bigc').textContent=`${a[3]}。${a[4]}。${a[5]}`;$('big').showModal();$('big').scrollTop=0}});
+$('bigx').onclick=()=>$('big').close();$('big').onclick=e=>{if(e.target===$('big'))$('big').close()};
+$('cred').innerHTML=`館藏頁：<a href="${A[0][6]}">${A[0][5]}</a>。`;
+$('mode').onclick=e=>{const m=e.target.dataset.m;if(m){st.m=m;view()}};
+$('sm').onclick=()=>{st.z=Math.max(15,st.z-2);view()};$('lg').onclick=()=>{st.z=Math.min(30,st.z+2);view()};
+$('more').onclick=()=>$('more').setAttribute('aria-expanded',$('bar').classList.toggle('open'));
+$('find').onsubmit=e=>{e.preventDefault();search()};$('shut').onclick=shut;
+$('hits').onclick=e=>{const b=e.target.closest('button');if(b)open(+b.dataset.id.slice(1,3),b.dataset.id,1)};
+let tick=0;addEventListener('scroll',()=>{if(tick)return;tick=setTimeout(()=>{tick=0;if(!cur||Date.now()<quiet)return;const id=top_();if(id&&id[0]==='p'){st.id=id;keep();syncSec(id)}},250)},{passive:true});
+const fromHash=()=>{const m=/^#(?:juan(\d+)|(p(\d\d)-\d{3}))$/.exec(location.hash);if(!m)return;const j=+(m[1]||m[3]);if(j===1){m[2]?open(j,m[2],1):begin(j);return 1}};
+addEventListener('hashchange',fromHash);
+view();
+const start=d=>{if(d?.q){$('q').value=d.q}if(!fromHash())!st.id||st.id==='p01-001'?open(1):st.id.endsWith('-001')?begin(+st.id.slice(1,3)):open(+st.id.slice(1,3),st.id)};
+start();
+}</script></body></html>
