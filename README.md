@@ -15,6 +15,7 @@
 | --- | --- | --- |
 | 楞嚴經（大佛頂如來密因修證了義諸菩薩萬行首楞嚴經），10 卷 | [shurangama](shurangama/) | CBETA，大正藏第 19 冊 No. 945 |
 | 金剛經（金剛般若波羅蜜經），1 卷 | [diamond](diamond/) | CBETA，大正藏第 8 冊 No. 235 |
+| 圓覺經（大方廣圓覺修多羅了義經），1 卷 | [perfect-enlightenment](perfect-enlightenment/) | CBETA，大正藏第 17 冊 No. 842 |
 
 ## 每部經的資料夾
 
