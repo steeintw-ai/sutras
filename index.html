@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<title>佛經白話對照</title>
+<meta name="description" content="佛經原文與 AI 協助翻譯的白話逐段對照。譯文未經檢正，僅供非營利使用。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1712);--ink:light-dark(#1c1a17,#ece4d6);--soft:light-dark(#6b645a,#a99f8f);--line:light-dark(#e6e0d4,#3a332a);
+--gold:light-dark(#f2b632,#6b4a12);--gold2:light-dark(#dc9c17,#573b0d);--goldink:light-dark(#2a1c02,#ffe9bd);--red:light-dark(#ad1238,#ff8fa6);--redbg:light-dark(#ad1238,#8e1330);--hit:light-dark(#ffe28a,#7a5a00);--f1:linear-gradient(90deg,light-dark(#fff3cf,#8a6420),light-dark(#ffe6a3,#7a5516));--f2:linear-gradient(90deg,light-dark(#f3cf74,#5e410f),light-dark(#ffe9b0,#7a5718));--mount:light-dark(#24584f,#1d463f);--z:18px}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#fff;--ink:#1c1a17;--soft:#6b645a;--line:#e6e0d4;--gold:#f2b632;--gold2:#dc9c17;--goldink:#2a1c02;--red:#ad1238;--redbg:#ad1238;--hit:#ffe28a;--f1:linear-gradient(90deg,#fff3cf,#ffe6a3);--f2:linear-gradient(90deg,#f3cf74,#ffe9b0);--mount:#24584f}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 'Noto Sans TC',system-ui,'PingFang TC','Microsoft JhengHei',sans-serif}
+h1,h2,.fold{font-family:'Noto Serif TC','Songti TC','PMingLiU',serif}
+a{color:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--gold);color:var(--goldink);padding-top:clamp(24px,4vw,56px)}
+h1{font-size:clamp(38px,6vw,72px);line-height:1.15;font-weight:900;margin:0}
+header p{max-width:46em;margin:.5em 0 0}header .ai{padding-bottom:18px}
+.lotus{height:50px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2272%22 height=%2250%22 viewBox=%220 0 72 50%22%3E%3Cg id=%22b%22%3E%3Cpath d=%22M-36 50C-36 26-18 14 0 3 18 14 36 26 36 50Z%22 fill=%22%231f6b5e%22/%3E%3Cpath d=%22M-29 50C-28 31-14 20 0 11 14 20 28 31 29 50Z%22 fill=%22%237fb69c%22/%3E%3Cpath d=%22M36 50C36 26 54 14 72 3 90 14 108 26 108 50Z%22 fill=%22%231f6b5e%22/%3E%3Cpath d=%22M43 50C44 31 58 20 72 11 86 20 100 31 101 50Z%22 fill=%22%237fb69c%22/%3E%3C/g%3E%3Cpath d=%22M3 50C4 32 20 20 36 9 52 20 68 32 69 50Z%22 fill=%22%23ad1238%22/%3E%3Cpath d=%22M9 50C11 35 23 25 36 16 49 25 61 35 63 50Z%22 fill=%22%23e9859a%22/%3E%3Cpath d=%22M15 50C17 39 26 31 36 24 46 31 55 39 57 50Z%22 fill=%22%23fff1e6%22/%3E%3Cpath d=%22M27 50C27 43 31 38 36 34 41 38 45 43 45 50Z%22 fill=%22%23ad1238%22/%3E%3C/svg%3E") repeat-x center bottom/72px 50px}
+.book{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;padding-block:clamp(32px,5vw,64px)}
+.book+.book{border-top:1px solid var(--line)}
+.scroll{display:block;padding:24px 12px;background:var(--mount);box-shadow:inset 0 0 0 3px var(--mount),inset 0 0 0 4px #d9ad4c}
+.scroll img{display:block;width:clamp(150px,20vw,230px);height:auto}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.15;font-weight:900;margin:0}h2 a{text-decoration:none}h2 a:hover{color:var(--red)}
+.full{color:var(--soft);margin:.4em 0 0}.sum{max-width:36em;margin:.8em 0 0}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;margin-top:1em;border-radius:6px;background:var(--redbg);color:#fff;font-weight:700;text-decoration:none}
+.folds{display:flex;margin-top:28px;max-width:760px}
+.fold{flex:1;display:block;text-align:center;height:176px;padding:16px 0;text-decoration:none;color:var(--goldink);font-weight:700;font-size:18px;letter-spacing:.06em;background:var(--f1)}
+.fold:nth-child(even){background:var(--f2);transform:translateY(6px)}.fold:hover{background:var(--redbg);color:#fff}
+.fold .w{display:inline-block;writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;height:100%;text-align:left;white-space:nowrap}.fold small{display:inline-block;margin-top:.8em;font-size:13px;font-weight:400;letter-spacing:.04em}
+footer{background:var(--gold);color:var(--goldink);padding-block:24px 32px;font-size:15px}footer p{max-width:62em;margin:0 0 .6em}footer h2{font-size:20px;margin:0 0 .5em}
+@media(max-width:640px){.book{grid-template-columns:minmax(0,1fr)}.scroll{order:1;justify-self:center}}
+</style></head><body>
+<header><div class="in"><h1>佛經白話對照</h1>
+<p>佛經原文和白話逐段對照，每部經一頁。目前有一部，之後會再加。</p>
+<p class="ai"><b>白話由 AI 協助翻譯，未經檢正。</b>我沒有能力確認譯文是否正確，閱讀時請以經文原文和歷代註疏為準。本站生成的內容不得用於營利。</p></div><div class="lotus"></div></header>
+<main class="in">
+<!-- 加新經典：複製下面這個 article，改資料夾名稱、圖片、經名、說明和各卷連結 -->
+<article class="book">
+<a class="scroll" href="shurangama/" aria-label="打開楞嚴經"><img src="shurangama/img/01.jpg" width="644" height="1380" alt="釋迦說法圖，日本，16 世紀，史密森尼國立亞洲藝術博物館"></a>
+<div><h2><a href="shurangama/">楞嚴經</a></h2>
+<p class="full">大佛頂如來密因修證了義諸菩薩萬行首楞嚴經，唐 般剌蜜帝譯，10 卷</p>
+<p class="sum">從阿難托缽時遇難說起，佛陀追問心在哪裡，再說如來藏、二十五種圓通、楞嚴咒、修行的位次，以及修定時會遇到的五十種陰魔。</p>
+<a class="go" href="shurangama/">開始讀</a>
+<nav class="folds" aria-label="楞嚴經各卷"><a class="fold" href="shurangama/#juan1"><span class="w">卷一<small>七處徵心</small></span></a><a class="fold" href="shurangama/#juan2"><span class="w">卷二<small>八還辨見</small></span></a><a class="fold" href="shurangama/#juan3"><span class="w">卷三<small>七大圓融</small></span></a><a class="fold" href="shurangama/#juan4"><span class="w">卷四<small>世界相續</small></span></a><a class="fold" href="shurangama/#juan5"><span class="w">卷五<small>諸聖圓通</small></span></a><a class="fold" href="shurangama/#juan6"><span class="w">卷六<small>耳根圓通</small></span></a><a class="fold" href="shurangama/#juan7"><span class="w">卷七<small>楞嚴神咒</small></span></a><a class="fold" href="shurangama/#juan8"><span class="w">卷八<small>修行位次</small></span></a><a class="fold" href="shurangama/#juan9"><span class="w">卷九<small>五陰魔境</small></span></a><a class="fold" href="shurangama/#juan10"><span class="w">卷十<small>五陰妄想</small></span></a></nav></div>
+</article>
+</main>
+<div class="lotus"></div>
+<footer><div class="in"><h2>版權與來源</h2>
+<p>經文原文出自財團法人佛教電子佛典基金會（CBETA）「CBETA 電子佛典集成」，聲明全文、版本資訊和圖片來源列在各經頁面最下方，原始檔在各經的資料夾裡。</p>
+<p>原文，以及這裡生成的白話翻譯、大意和段落名稱，都採用<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際授權條款</a>，任何人都不得拿去販售或做其他營利用途。古畫圖像屬公有領域（CC0），不受這項限制。</p>
+<p>白話未經 CBETA 審閱或認可。</p></div></footer>
+</body></html>
