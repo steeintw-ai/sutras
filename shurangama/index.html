@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <title>楞嚴經白話對照</title>
-<meta name="description" content="楞嚴經十卷，CBETA 原文與 AI 協助翻譯的白話逐段對照。譯文未經檢正，僅供非營利使用。">
+<meta name="description" content="楞嚴經十卷，CBETA 原文與白話逐段左右對照。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 72 60%22%3E%3Cpath d=%22M0 60C0 36 18 20 36 6 54 20 72 36 72 60Z%22 fill=%22%231f6b5e%22/%3E%3Cpath d=%22M9 60C10 41 23 27 36 17 49 27 62 41 63 60Z%22 fill=%22%23ad1238%22/%3E%3Cpath d=%22M20 60C21 48 28 39 36 32 44 39 51 48 52 60Z%22 fill=%22%23ffe9b0%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,7 @@ header{background:var(--gold);color:var(--goldink);padding-top:clamp(20px,2.6vw,
 header .in{display:grid;grid-template-columns:minmax(200px,17em) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:center;padding-bottom:20px}
 @media(max-width:900px){header .in{grid-template-columns:minmax(0,1fr)}}
 h1{font-size:clamp(38px,5.4vw,66px);line-height:1.1;margin:0;font-weight:900}
-header p{margin:6px 0 0;max-width:46em}header .up{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700}header .ai{max-width:1240px;margin:auto;padding:0 max(16px,3vw) 14px;line-height:1.7}
+header p{margin:6px 0 0;max-width:46em}header .up{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700}
 #book{display:flex;filter:drop-shadow(0 10px 8px rgb(80 45 0/.28))}
 .fold{flex:1;display:flex;align-items:flex-start;justify-content:center;min-height:clamp(190px,20vw,236px);padding:20px 0;border:0;border-radius:0;font-size:clamp(17px,1.9vw,23px);font-weight:700;letter-spacing:.12em;color:var(--goldink);background:var(--f1)}
 .fold:nth-child(even){background:var(--f2);transform:translateY(7px)}
@@ -88,7 +88,7 @@ footer{background:var(--gold);color:var(--goldink);padding-block:28px;font-size:
 @media(max-width:820px){.inset{margin-left:0}}
 @media(max-width:640px){.cols .n{display:none}#open{grid-template-columns:minmax(0,1fr)}#open .txt{order:-1}#toc{display:none}.pic{justify-self:center}.pic img{height:auto;width:min(70vw,300px)}.wide .pic img{width:100%}.pic figcaption{max-width:100%}.wide .pic{justify-self:stretch;width:100%}.inset{grid-template-columns:minmax(0,1fr);justify-items:center;gap:0}.row,.only-t .row,.only-s .row{grid-template-columns:minmax(0,1fr);row-gap:.7em}.n{text-align:left;padding:0}.v,.d{grid-column:1;grid-row:2}.v{grid-template-columns:minmax(0,1fr)}.v .t{margin-bottom:.7em}.row>.t{padding-left:.9em;border-left:1px solid var(--gold)}.fold{min-height:176px;letter-spacing:.04em;padding:14px 0}.fold small{font-size:13px;letter-spacing:0}#vol{max-width:7em}#bar .in{gap:6px}}
 </style></head><body>
-<header><div class="in"><div><a class="up" href="../">所有經典</a><h1>楞嚴經</h1><p>原文和白話逐段左右對照，全十卷。點經本的一摺就打開那一卷。</p></div><nav id="book" aria-label="選卷"></nav></div><p class="ai"><b>白話由 AI 協助翻譯，未經檢正。</b>我沒有能力確認譯文是否正確，閱讀時請以經文原文和歷代註疏為準。本站生成的內容不得用於營利。</p><div class="lotus"></div></header>
+<header><div class="in"><div><a class="up" href="../">所有經典</a><h1>楞嚴經</h1><p>原文和白話逐段左右對照，全十卷。點經本的一摺就打開那一卷。</p></div><nav id="book" aria-label="選卷"></nav></div><div class="lotus"></div></header>
 <div id="bar"><div class="in">
 <select id="vol" aria-label="卷"></select><select id="sec" aria-label="跳到段落"></select>
 <button id="more" aria-expanded="false" aria-controls="tools">搜尋與字級</button>
@@ -97,9 +97,9 @@ footer{background:var(--gold);color:var(--goldink);padding-block:28px;font-size:
 <form id="find" role="search"><input id="q" type="search" placeholder="搜尋十卷全文" aria-label="搜尋十卷全文" autocomplete="off"><button>搜尋</button></form></div>
 </div></div>
 <section id="res" hidden aria-live="polite"><div class="in"><div class="top"><span id="cnt"></span><button id="shut">關閉搜尋</button></div><ol id="hits"></ol></div></section>
-<main class="in"><section id="open"></section><div class="row cols"><div class="n"></div><p class="s">經文原文</p><p class="t">白話（AI 協助翻譯，未經檢正）</p></div><div id="rows"><p>經文載入中…</p></div><svg class="end" viewBox="-110 -110 220 124" aria-hidden="true"><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#1f6b5e" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-74) scale(0.62)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#1f6b5e" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(74) scale(0.62)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#c43a58" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-58) scale(0.86)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#c43a58" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(58) scale(0.86)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#ad1238" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-38) scale(1)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#ad1238" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(38) scale(1)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#d9607a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-19) scale(1.08)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#d9607a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(19) scale(1.08)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#e9859a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(0) scale(1.12)"/><path d="M-30-1C-16 12 16 12 30-1 14-7-14-7-30-1Z" fill="#d9ad4c"/></svg><div class="nav"><button id="prev">上一卷</button><button id="next">下一卷</button></div></main><div class="lotus"></div><dialog id="big" aria-label="放大圖像"><button id="bigx">關閉</button><img id="bigi" alt=""><p id="bigc"></p></dialog>
+<main class="in"><section id="open"></section><div class="row cols"><div class="n"></div><p class="s">經文原文</p><p class="t">白話</p></div><div id="rows"><p>經文載入中…</p></div><svg class="end" viewBox="-110 -110 220 124" aria-hidden="true"><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#1f6b5e" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-74) scale(0.62)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#1f6b5e" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(74) scale(0.62)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#c43a58" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-58) scale(0.86)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#c43a58" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(58) scale(0.86)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#ad1238" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-38) scale(1)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#ad1238" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(38) scale(1)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#d9607a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(-19) scale(1.08)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#d9607a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(19) scale(1.08)"/><path d="M0 0C-24-26-22-62 0-92 22-62 24-26 0 0Z" fill="#e9859a" stroke="#d9ad4c" stroke-width="1.6" transform="rotate(0) scale(1.12)"/><path d="M-30-1C-16 12 16 12 30-1 14-7-14-7-30-1Z" fill="#d9ad4c"/></svg><div class="nav"><button id="prev">上一卷</button><button id="next">下一卷</button></div></main><div class="lotus"></div><dialog id="big" aria-label="放大圖像"><button id="bigx">關閉</button><img id="bigi" alt=""><p id="bigc"></p></dialog>
 <footer><div class="in"><h2>版權與來源</h2>
-<p>原文出自財團法人佛教電子佛典基金會（CBETA）「CBETA 電子佛典集成」所收《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》，唐 般剌蜜帝譯。原文，以及這裡生成的白話翻譯、各卷大意和段落名稱，都採用<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際授權條款</a>，僅供非營利使用，任何人都不得拿去販售或做其他營利用途。轉載或改作時請保留出處和聲明，並以相同授權釋出。</p>
+<p>原文出自財團法人佛教電子佛典基金會（CBETA）「CBETA 電子佛典集成」所收《大佛頂如來密因修證了義諸菩薩萬行首楞嚴經》，唐 般剌蜜帝譯。原文，以及這裡生成的白話翻譯、各卷大意和段落名稱，都採用<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際授權條款</a>。轉載或改作時請保留出處和聲明，並以相同授權釋出。</p>
 <h3>CBETA 電子佛典資料庫使用說明</h3>
 <p>以下照錄 CBETA <a href="https://www.cbeta.org/copyright">版權宣告</a>第一節全文，2026 年 12 月 27 日讀取，最新內容請以該頁為準。</p>
 <blockquote cite="https://www.cbeta.org/copyright"><ol>
@@ -117,9 +117,9 @@ footer{background:var(--gold);color:var(--goldink);padding-block:28px;font-size:
 <dt>檔頭聲明</dt><dd lang="en">Available for non-commercial use when distributed with this header intact.</dd></dl>
 <h3>這份對照做了哪些處理</h3>
 <p>文字與標點依 CBETA，未更動；行首行末接成段落，校勘註未收錄，底本夾注放在（）內，缺字以 Unicode 字呈現。偈頌逐句對照，咒語逐句分列。</p>
-<p>白話是依原文改作的翻譯，由 AI（Anthropic 的 Claude）協助逐段翻譯。我沒有能力檢正譯文是否正確，譯文也未經佛學專家審訂，未經 CBETA 審閱或認可。義理有疑問時請以原文與歷代註疏為準。右欄（）內是翻譯時加的簡短說明。各卷大意、選單和目錄裡的段落名稱是為了方便跳讀而加，不是經文。</p>
+<p>白話是依原文改作的翻譯，右欄（）內是翻譯時加的簡短說明。各卷大意、選單和目錄裡的段落名稱是為了方便跳讀而加，不是經文。</p>
 <h3>圖像</h3>
-<p>圖像都是博物館標示為公有領域、以 CC0 開放使用的作品，不受上面的非營利限制。這些畫原本各自獨立，不是為楞嚴經畫的，是依各卷內容選配。為了版面裁過邊，卷九只取繪卷的一段，畫面本身沒有改動。<span id="cred"></span></p></div></footer>
+<p>圖像都是博物館標示為公有領域、以 CC0 開放使用的作品，不受上面的授權限制。這些畫原本各自獨立，不是為楞嚴經畫的，是依各卷內容選配。為了版面裁過邊，卷九只取繪卷的一段，畫面本身沒有改動。<span id="cred"></span></p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),N='一二三四五六七八九十',
 cap=['七處徵心','八還辨見','七大圓融','世界相續','諸聖圓通','耳根圓通','楞嚴神咒','修行位次','五陰魔境','五陰妄想'],
