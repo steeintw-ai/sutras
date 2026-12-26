@@ -17,6 +17,7 @@
 | 金剛經（金剛般若波羅蜜經），1 卷 | [diamond](diamond/) | CBETA，大正藏第 8 冊 No. 235 |
 | 圓覺經（大方廣圓覺修多羅了義經），1 卷 | [perfect-enlightenment](perfect-enlightenment/) | CBETA，大正藏第 17 冊 No. 842 |
 | 楞伽經（楞伽阿跋多羅寶經），4 卷 | [lankavatara](lankavatara/) | CBETA，大正藏第 16 冊 No. 670 |
+| 大乘理趣六波羅蜜多經，10 卷 | [six-paramitas](six-paramitas/) | CBETA，大正藏第 8 冊 No. 261 |
 | 維摩詰經（維摩詰所說經），3 卷 | [vimalakirti](vimalakirti/) | CBETA，大正藏第 14 冊 No. 475 |
 
 ## 每部經的資料夾
