@@ -464,11 +464,11 @@
 
 | 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
 | --- | --- | --- | --- |
-| 01-015 | 修改 | 「承受佛陀的威神力」中「承受」多指承擔重負，改為尊崇自然之「承蒙佛陀的威神力」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-022 | 修改 | 「歎未曾有」依審查包譯名表「得未曾有／歎未曾有＝讚歎從來沒有過」統一為「讚歎從來沒有過」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-028 | 修改 | 「速朽之法」原譯「很快就會衰朽的東西」，「東西」在說法中略顯輕浮，改為「很快就會衰朽的法」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-044 | 修改 | 「我」與「無我」引號改為單引號『我』與『無我』，與全經格式統一。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-046 | 修改 | 「稽首作禮」依譯名表統一為「稽首頂禮」；「世間有誰是真正有天眼的？」改為更簡練之「世間誰有真正的天眼？」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-048 | 修改 | 「心污垢」將名詞作形容詞不合漢語語法，改為「心有垢染」；「您以心的本相得到解脫的時候」添主詞易偏向個人手段，改為「當心相得到解脫時，難道還有垢染嗎？」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-050 | 修改 | 「稽首作禮」依譯名表統一為「稽首頂禮」；「我所有」引號改為單引號『我所有』。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
-| 01-060 | 修改 | 「稽首我足」依譯名表統一為「稽首頂禮我的雙足」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-015 | 修改 | 「承受佛陀的威神力」中「承受」多指承擔重負，改為尊崇自然之「承蒙佛陀的威神力」。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-022 | 修改 | 「歎未曾有」依審查包譯名表「得未曾有／歎未曾有＝讚歎從來沒有過」統一為「讚歎從來沒有過」。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-028 | 修改 | 「速朽之法」原譯「很快就會衰朽的東西」，「東西」在說法中略顯輕浮，改為「很快就會衰朽的法」。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-044 | 修改 | 「我」與「無我」引號改為單引號『我』與『無我』，與全經格式統一。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-046 | 修改 | 「稽首作禮」依譯名表統一為「稽首頂禮」；「世間有誰是真正有天眼的？」改為更簡練之「世間誰有真正的天眼？」。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-048 | 修改 | 「心污垢」將名詞作形容詞不合漢語語法，改為「心有垢染」；「您以心的本相得到解脫的時候」添主詞易偏向個人手段，改為「當心相得到解脫時，難道還有垢染嗎？」。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-050 | 修改 | 「稽首作禮」依譯名表統一為「稽首頂禮」；「我所有」引號改為單引號『我所有』。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
+| 01-060 | 修改 | 「稽首我足」依譯名表統一為「稽首頂禮我的雙足」。 | [#13](https://github.com/steeintw-ai/sutras/pull/13) |
