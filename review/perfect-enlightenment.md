@@ -348,11 +348,11 @@
 
 | 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
 | --- | --- | --- | --- |
-| 01-045 | 修改 | 「也是這樣」後接逗號使比喻與結論層次不清，依原文「首已斷故無能斷者；則以礙心自滅諸礙，礙已斷滅無滅礙者」改用分號。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-047 | 修改 | 「善男子！你們應當知道！」連續驚嘆號語氣過急，改為逗號使誦讀平穩自然。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-090 | 修改 | 「我們菩薩」指代生硬不自然，依原文「我等菩薩」改為「我們這些菩薩」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-102 | 修改 | 「實行什麼樣的行」單字「行」作名詞讀來拗口，改為「實行什麼樣的行法」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-113 | 修改 | 「都全部能夠知道」連用「都全部能夠」贅字疊詞，改為「都能全部知道」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-120 | 修改 | 「這部經，是……這部經，名叫……」主詞後逗號過多語意破碎，刪除逗號使誦讀節奏更流暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-121 | 修改 | 「假使有人，用……」逗號過多斷句破碎；「百條恒河沙數的眾生」語法混亂，改為「像一百條恒河沙那麼多的眾生」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
-| 01-122 | 修改 | 「我們金剛」改為「我們這些金剛」；「他的家，乃至永遠沒有災難障礙」去除直譯翻譯腔，改為「連他的家也永遠沒有災難障礙」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fperfect-enlightenment-readability) |
+| 01-045 | 修改 | 「也是這樣」後接逗號使比喻與結論層次不清，依原文「首已斷故無能斷者；則以礙心自滅諸礙，礙已斷滅無滅礙者」改用分號。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-047 | 修改 | 「善男子！你們應當知道！」連續驚嘆號語氣過急，改為逗號使誦讀平穩自然。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-090 | 修改 | 「我們菩薩」指代生硬不自然，依原文「我等菩薩」改為「我們這些菩薩」。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-102 | 修改 | 「實行什麼樣的行」單字「行」作名詞讀來拗口，改為「實行什麼樣的行法」。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-113 | 修改 | 「都全部能夠知道」連用「都全部能夠」贅字疊詞，改為「都能全部知道」。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-120 | 修改 | 「這部經，是……這部經，名叫……」主詞後逗號過多語意破碎，刪除逗號使誦讀節奏更流暢。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-121 | 修改 | 「假使有人，用……」逗號過多斷句破碎；「百條恒河沙數的眾生」語法混亂，改為「像一百條恒河沙那麼多的眾生」。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
+| 01-122 | 修改 | 「我們金剛」改為「我們這些金剛」；「他的家，乃至永遠沒有災難障礙」去除直譯翻譯腔，改為「連他的家也永遠沒有災難障礙」。 | [#10](https://github.com/steeintw-ai/sutras/pull/10) |
