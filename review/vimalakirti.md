@@ -456,3 +456,19 @@
 | 03-083 | 修改 | 「不疑」肯定前句必得此法。原譯讀成聽者得法後沒有疑惑。僧肇等《注維摩詰經》卷十鳩摩羅什注「經涉生死究竟必得」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8006-L8008)、僧肇等《注維摩詰經》卷十僧肇注「若聞能誦持者必得不疑」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8011-L8012) | [#11](https://github.com/steeintw-ai/sutras/pull/11) |
 | 03-089 | 修改 | 羅什說此處先讚深經，下文才說受持宣行，不宜直接把經典等同法供養。「陀羅尼印印之」前印為名詞，後印為動詞。末段「無有盡相」承畢竟滅，保留字面，不把注中的實相另寫入正文。承前後因緣法的生滅，與 03-052「無所歸」同用「歸趨」，避免誤讀成宗教上的歸依。僧肇等《注維摩詰經》卷十鳩摩羅什注「若經中說實相，實相即是印。」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8133-L8136)、僧肇等《注維摩詰經》卷十僧肇注「滅無所滅即是無盡義也。」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8314-L8317)、僧肇等《注維摩詰經》卷十僧肇注「其有不從未來來、其無不歸入過去」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8299-L8303)、僧肇等《注維摩詰經》卷十鳩摩羅什注「上來讚歎深經，今始更明受持宣行，行法供養也。」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8225-L8227)、僧肇等《注維摩詰經》卷九僧肇注「諸法始無所來、終無所歸。」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L7548-L7549) | [#11](https://github.com/steeintw-ai/sutras/pull/11) |
 | 03-093 | 修改 | 兩相對舉文飾與深義。「雜」是各式詞句，原譯額外判為紊亂。前後兩處一致。僧肇等《注維摩詰經》卷十僧肇注「捨本尋末唯文飾是好。」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T38/T38n1775.xml#L8404-L8405)、玄奘譯《說無垢稱經》卷六「信樂種種綺飾文詞相印」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T14/T14n0476.xml#L2824-L2825) | [#11](https://github.com/steeintw-ai/sutras/pull/11) |
+
+
+# 五、易讀性校對結果
+
+只列有改的，和提出來但沒有採用的。
+
+| 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
+| --- | --- | --- | --- |
+| 01-015 | 修改 | 「承受佛陀的威神力」中「承受」多指承擔重負，改為尊崇自然之「承蒙佛陀的威神力」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-022 | 修改 | 「歎未曾有」依審查包譯名表「得未曾有／歎未曾有＝讚歎從來沒有過」統一為「讚歎從來沒有過」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-028 | 修改 | 「速朽之法」原譯「很快就會衰朽的東西」，「東西」在說法中略顯輕浮，改為「很快就會衰朽的法」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-044 | 修改 | 「我」與「無我」引號改為單引號『我』與『無我』，與全經格式統一。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-046 | 修改 | 「稽首作禮」依譯名表統一為「稽首頂禮」；「世間有誰是真正有天眼的？」改為更簡練之「世間誰有真正的天眼？」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-048 | 修改 | 「心污垢」將名詞作形容詞不合漢語語法，改為「心有垢染」；「您以心的本相得到解脫的時候」添主詞易偏向個人手段，改為「當心相得到解脫時，難道還有垢染嗎？」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-050 | 修改 | 「稽首作禮」依譯名表統一為「稽首頂禮」；「我所有」引號改為單引號『我所有』。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
+| 01-060 | 修改 | 「稽首我足」依譯名表統一為「稽首頂禮我的雙足」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fvimalakirti-readability) |
