@@ -185,17 +185,17 @@
 
 | 段落 | 結果 | 說明和依據 | PR |
 | --- | --- | --- | --- |
-| 01-007 | 修改 | 玄奘卷五七七明標善現答話，宗密《纂要》卷一亦同。刪去原文未明說的複數「我們」。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-019 | 無定論 | 智顗《金剛般若經疏》卷一兼記「從六百至一千」和「最後五百」，宗泐、如玘《註解》卷一指第五個五百年。保留原譯，不標年代。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-034 | 修改 | 依吉藏《疏》卷三「守護他心」、宗密《纂要》卷一「能令眾生不起煩惱」，補足無諍三昧的簡註。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-047 | 無定論 | 真諦、玄奘作「或」，義淨作「及」。吉藏《金剛般若疏》卷三舉文殊、普賢等，宗泐、如玘《註解》卷一指持說者。保留「或」，不限定弟子身分。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-057 | 修改 | 兩處「受持」依譯名表譯「信受奉持」（窺基《贊述》卷一）。「實相」沿用吉藏《疏》卷四的現前義，玄奘作「真實想」。五百年的分期無定論，同 01-019。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-058 | 維持 | 吉藏《疏》卷四說不住般若，宗泐、如玘《註解》卷一說非住佛道。保留「不是（真正的）安住」，不補受詞。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-066 | 修改 | 義淨譯「是人於前世中造諸惡業，應墮惡道」，玄奘譯「諸不淨業應感惡趣」。讓「這個人」作墮入惡道的主詞。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-070 | 維持 | 義淨譯「實無有法可名發趣菩薩乘者」，窺基《贊述》卷二釋「不作我能發心之念」。保留「叫做發心……的人」。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-071 | 修改 | 真諦作「如來所得」，義淨作「是所證」，玄奘作「能證」。依 01-073 的答語，問如來有何所得，避免誤解為詢問成佛的方法。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-072 | 修改 | 真諦譯「無有一法如來所得」，宗泐、如玘《註解》卷一說「善現既會法無所得」。答句沿用 01-071 所問。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-073 | 修改 | 吉藏《疏》卷四「以無所得故乃得記耳」。正反兩句都說如來有無所得，後句以括號標出省略的主詞。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-077 | 修改 | 依無著《金剛般若波羅蜜經論》卷三、窺基《贊述》卷二，將「無我、無法」譯為「人、法都無我」，避免把法無我誤讀成一切法都不存在。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 01-114 | 維持 | 依羅什本兩處「不」及子璿《刊定記》卷六「前敘後遮」保留兩句。真諦、玄奘所遮命題不同，窺基《贊述》卷二亦載刪「不」之解。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
-| 全經「即非……是名……」 | 維持 | 括註「實有的」有 01-121 及吉藏《疏》卷四假名義為據。窺基《贊述》卷二另以法身、外相釋 01-099，保留括號，不作一律的字義。 | [本次校訂](https://github.com/steeintw-ai/sutras/pulls?q=is%3Apr+head%3Areview%2Fdiamond) |
+| 01-007 | 修改 | 玄奘卷五七七明標善現答話，宗密《纂要》卷一亦同。刪去原文未明說的複數「我們」。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-019 | 無定論 | 智顗《金剛般若經疏》卷一兼記「從六百至一千」和「最後五百」，宗泐、如玘《註解》卷一指第五個五百年。保留原譯，不標年代。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-034 | 修改 | 依吉藏《疏》卷三「守護他心」、宗密《纂要》卷一「能令眾生不起煩惱」，補足無諍三昧的簡註。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-047 | 無定論 | 真諦、玄奘作「或」，義淨作「及」。吉藏《金剛般若疏》卷三舉文殊、普賢等，宗泐、如玘《註解》卷一指持說者。保留「或」，不限定弟子身分。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-057 | 修改 | 兩處「受持」依譯名表譯「信受奉持」（窺基《贊述》卷一）。「實相」沿用吉藏《疏》卷四的現前義，玄奘作「真實想」。五百年的分期無定論，同 01-019。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-058 | 維持 | 吉藏《疏》卷四說不住般若，宗泐、如玘《註解》卷一說非住佛道。保留「不是（真正的）安住」，不補受詞。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-066 | 修改 | 義淨譯「是人於前世中造諸惡業，應墮惡道」，玄奘譯「諸不淨業應感惡趣」。讓「這個人」作墮入惡道的主詞。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-070 | 維持 | 義淨譯「實無有法可名發趣菩薩乘者」，窺基《贊述》卷二釋「不作我能發心之念」。保留「叫做發心……的人」。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-071 | 修改 | 真諦作「如來所得」，義淨作「是所證」，玄奘作「能證」。依 01-073 的答語，問如來有何所得，避免誤解為詢問成佛的方法。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-072 | 修改 | 真諦譯「無有一法如來所得」，宗泐、如玘《註解》卷一說「善現既會法無所得」。答句沿用 01-071 所問。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-073 | 修改 | 吉藏《疏》卷四「以無所得故乃得記耳」。正反兩句都說如來有無所得，後句以括號標出省略的主詞。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-077 | 修改 | 依無著《金剛般若波羅蜜經論》卷三、窺基《贊述》卷二，將「無我、無法」譯為「人、法都無我」，避免把法無我誤讀成一切法都不存在。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 01-114 | 維持 | 依羅什本兩處「不」及子璿《刊定記》卷六「前敘後遮」保留兩句。真諦、玄奘所遮命題不同，窺基《贊述》卷二亦載刪「不」之解。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
+| 全經「即非……是名……」 | 維持 | 括註「實有的」有 01-121 及吉藏《疏》卷四假名義為據。窺基《贊述》卷二另以法身、外相釋 01-099，保留括號，不作一律的字義。 | [#2](https://github.com/steeintw-ai/sutras/pull/2) |
