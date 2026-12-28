@@ -1064,5 +1064,10 @@
 | 02-104 | 修改 | 依對審意見將反詰第二動作成雙否定，改為「怎麼能在他們貧苦時不去救濟、不讓他們歡喜，反而想要退回？」，反詰語氣明確無歧義。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-108 | 修改 | 反詰問句「何必受苦呢」原譯誤作句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 03-023 | 修改 | 「漫漫長夜的黑暗中」疊字贅飾，精簡為「生死長夜的黑暗中」，文氣更為凝鍊。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
-| 03-024 | 修改 | 天神臨終獨自自哀，前後均用「我」，將突出的複數「我們沒有依靠」修正為「我沒有依靠」，人稱前後一致。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-024 | 維持 | 曾提議將天神臨終自哀改為單數「我」，對審 AI 指出原文特用「我等」可能兼指悲哭天女，保留複數「我們」之經意，維持原譯。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 03-034 | 修改 | 「安置在涅槃無上解脫」結尾懸空缺少處所詞，補入「之處」使句意完整自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-021 | 修改 | 原譯將「法施之者」譯為「法施的人」，致使「人」與「財施」對比不稱，調整為「行法施勝過財施」文意更加對稱明晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-026 | 修改 | 原譯「安置在無比清淨的涅槃」句末缺少處所詞，補入「之處」使句意結構完整。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-033 | 修改 | 原譯「準備七聖財」略帶現代口語色彩，依原文字義改為「具備七聖財」更精確合度。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-041 | 修改 | 反詰問句結尾誤作句號，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-057 | 修改 | 「迅速得到成就」冗贅生硬，精簡為「迅速成就」更自然流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
