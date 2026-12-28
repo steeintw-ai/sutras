@@ -1074,8 +1074,14 @@
 | 04-057 | 修改 | 「迅速得到成就」冗贅生硬，精簡為「迅速成就」更自然流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 05-008 | 修改 | 反詰問句「何況……呢」原譯誤以句號結尾，語氣不順，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 05-011 | 修改 | 反詰問句「何況……」結尾誤以句號收結，補入語助詞「呢」並改為問號，使語氣完足自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
-| 05-015 | 修改 | 原譯在假設句中途誤斷為句號致文意懸空，且「離開瞋恚傷害的心」具直譯生硬感；改為逗號連接並修為「不起瞋恚傷害的心」，使全句連貫通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
-| 05-021 | 修改 | 反詰句「何況得見」原譯誤作句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-015 | 修改 | 依對審意見改為逗號連接並修為「捨離對他們瞋恚傷害的心」，使上下文「云何今日乃發是心」自然承接且全句通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-021 | 修改 | 反詰句「何況得見」原譯誤作句號結尾，修正為問號；並確認保留結尾「慈氏！應當知道，這就叫做離開偷盜業的四種果報。」白話無誤。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 05-028 | 修改 | 反詰句「怎麼能侵奪呢」原譯誤以句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 05-035 | 修改 | 原譯直譯「故」字作「因為不用五欲的利斧砍壞它」，因果語氣倒置且生硬拗口；改為「不讓五欲的利斧砍壞它」，語意精確自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 05-039 | 修改 | 反詰問句結尾誤以句號收結，修正為問號；「那地」略帶直譯生硬感，改為「那處地方」更為流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-007 | 修改 | 刪去生硬贅字「的」，改為「如果違犯，就獲得大重罪」，句意簡潔流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-022 | 修改 | 反詰問句結尾誤作句號收結，補入語助詞「呢」並改為問號，語氣完整自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-024 | 修改 | 「對那罵的人」直譯生硬粗疏，改為「對那辱罵的人」，文氣通達自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-028 | 修改 | 「聽到罵」文字粗糙，改為「聽到辱罵不生瞋恨，面對讚譽也不歡喜」，語意通暢對稱。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-059 | 修改 | 原譯將經典常見讚歎詞「得未曾有」直譯為「我從來沒有得到過」，將神變事誤當作個人獲取物，語意生硬乖隔；改為「真是前所未有」，貼合語境。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-060 | 修改 | 反詰問句「何況是這個法會呢」結尾誤以句號收結，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
