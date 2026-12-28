@@ -1069,5 +1069,13 @@
 | 04-021 | 修改 | 原譯將「法施之者」譯為「法施的人」，致使「人」與「財施」對比不稱，調整為「行法施勝過財施」文意更加對稱明晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 04-026 | 修改 | 原譯「安置在無比清淨的涅槃」句末缺少處所詞，補入「之處」使句意結構完整。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 04-033 | 修改 | 原譯「準備七聖財」略帶現代口語色彩，依原文字義改為「具備七聖財」更精確合度。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-038 | 修改 | 依校訂與對審意見將「亦不」之否定範疇釐清，明寫「也不會說」，避免被誤讀為實際說出厭退之語。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 04-041 | 修改 | 反詰問句結尾誤作句號，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 04-057 | 修改 | 「迅速得到成就」冗贅生硬，精簡為「迅速成就」更自然流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-008 | 修改 | 反詰問句「何況……呢」原譯誤以句號結尾，語氣不順，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-011 | 修改 | 反詰問句「何況……」結尾誤以句號收結，補入語助詞「呢」並改為問號，使語氣完足自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-015 | 修改 | 原譯在假設句中途誤斷為句號致文意懸空，且「離開瞋恚傷害的心」具直譯生硬感；改為逗號連接並修為「不起瞋恚傷害的心」，使全句連貫通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-021 | 修改 | 反詰句「何況得見」原譯誤作句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-028 | 修改 | 反詰句「怎麼能侵奪呢」原譯誤以句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-035 | 修改 | 原譯直譯「故」字作「因為不用五欲的利斧砍壞它」，因果語氣倒置且生硬拗口；改為「不讓五欲的利斧砍壞它」，語意精確自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-039 | 修改 | 反詰問句結尾誤以句號收結，修正為問號；「那地」略帶直譯生硬感，改為「那處地方」更為流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
