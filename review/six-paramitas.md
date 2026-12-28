@@ -1048,14 +1048,21 @@
 | 01-038 | 修改 | 「漫漫長夜黑暗」詞意重複且帶修飾贅字，改為「生死煩惱長夜的黑暗」更精準凝鍊。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 01-039 | 修改 | 「這三種法寶，一切眾生應當……」缺少介詞，語意生硬，補入「在這三種法寶之中」使文意連貫。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 01-045 | 修改 | 「難得的已經能夠得到」略顯直譯拗口，改為「難得的如今已經得到」更自然通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-046 | 維持 | 曾提請查證經意是否應為怨親未從我得益；經校訂 AI 與對審 AI 查證註疏無定論，依規則保留現行譯文，不在易讀性校對中更換主詞。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-019 | 修改 | 「如果說來」極易被讀者誤讀為口語連詞「說來／說起」，在「來」與「去」加上引號標明所指概念，句意更加明確。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
-| 02-020 | 修改 | 原譯缺少因果承接詞致語意懸空，補入「是為了」與後句「也為了」對應，句式更加整齊通順。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-020 | 修改 | 依對審意見將「是為了樂意修習……也為了使」改為「會樂意修習而得到安樂，也想使大乘法增長廣大」，句意順暢自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-024 | 修改 | 「非常願意樂意」同義疊床架屋，刪去贅詞改為「非常樂意聽聞」更自然簡練。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-034 | 修改 | 原譯在「如果」假設句中途誤斷為句號，改為逗號並補入「那麼」，使全句結構完整連貫。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-035 | 修改 | 依對審意見與 02-050、02-053 統一用詞，將生硬的「洗除一切障礙災難」改為「消除一切障礙災難」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-049 | 修改 | 依對審意見與同卷用詞統一，將生硬的「洗除障礙災難」改為「消除障礙災難」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-050 | 修改 | 「作他們的守護」具直譯腔，改為「常常守護他們」更自然流暢；「洗除災難」生硬，改為「消除障礙災難」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-053 | 修改 | 「作他們的守護」具翻譯腔，改為「常常守護他們以及他們所住的國土」；「洗除」改為「消除」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-059 | 修改 | 原譯將佛經固定四字成語「等無有異」（平等無別）之「等」誤譯為列舉詞「等等（等一樣）」，改為「平等而無差別」更精確通達。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-094 | 修改 | 「當……剛說完」略帶翻譯腔，刪除句首贅字「當」，並將「全都被摧毀滅除」精簡為「便全被摧滅」，文字更為俐落。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-097 | 修改 | 依對審意見與同卷用詞統一，將「洗除一切災難、苦厄」改為「消除一切災難、苦厄」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-103 | 修改 | 原譯將列舉災難全用逗號串接致層次散漫，依原文改回破折號夾注，語意結構更明晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
-| 02-104 | 修改 | 原譯「不救濟貧苦的他們，讓他們歡喜，而想要退回」邏輯關聯欠明，改為「怎麼能在他們貧苦時不加救濟、使他們歡喜，反而想要退回？」更顯反詰之情理。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-104 | 修改 | 依對審意見將反詰第二動作成雙否定，改為「怎麼能在他們貧苦時不去救濟、不讓他們歡喜，反而想要退回？」，反詰語氣明確無歧義。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
 | 02-108 | 修改 | 反詰問句「何必受苦呢」原譯誤作句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-023 | 修改 | 「漫漫長夜的黑暗中」疊字贅飾，精簡為「生死長夜的黑暗中」，文氣更為凝鍊。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-024 | 修改 | 天神臨終獨自自哀，前後均用「我」，將突出的複數「我們沒有依靠」修正為「我沒有依靠」，人稱前後一致。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-034 | 修改 | 「安置在涅槃無上解脫」結尾懸空缺少處所詞，補入「之處」使句意完整自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
