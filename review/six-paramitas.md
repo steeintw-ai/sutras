@@ -1029,3 +1029,22 @@
 | 10-045 | 維持 | 穿衣先後及左右均有直接音義依據，維持括注。 唐般若譯《大乘理趣六波羅蜜多經》卷十「解絡掖衣」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5098-L5098)；唐慧琳《一切經音義》卷四十一「先以此衣掩右腋交絡於左肩上然後披著三衣」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T54/T54n2128.xml#L87816-L87817) | [#12](https://github.com/steeintw-ai/sutras/pull/12) |
 | 10-051 | 修改 | 與 04-032、06-012、07-015 同列所施身分，頭、目分指頭和眼睛。已核對十卷所有連寫頭目的原句。 唐般若譯《大乘理趣六波羅蜜多經》卷十「頭目髓腦無所悋惜」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5124)；卷六「能捨一切頭目髓腦」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L2906)；卷七「所捨頭目髓腦手足支節」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L3330) | [#12](https://github.com/steeintw-ai/sutras/pull/12) |
 | 10-061 | 修改 | 接舍利弗答語，阿難仍稱世尊；補出再次囑咐者。 唐般若譯《大乘理趣六波羅蜜多經》卷十「爾時薄伽梵告舍利弗」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5109-L5110)；唐般若譯《大乘理趣六波羅蜜多經》卷十「復告阿難言：「汝當受持讀誦流布此經。」阿難陀言：「唯然，世尊！」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5186-L5187) | [#12](https://github.com/steeintw-ai/sutras/pull/12) |
+
+
+# 五、易讀性校對結果
+
+只列有改的，和提出來但沒有採用的。
+
+| 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
+| --- | --- | --- | --- |
+| 01-006 | 修改 | 前文自稱「朕」，後句突兀自稱「我姑且」；且「再三反覆研讀」語意重複，刪去多餘代詞並精簡研讀表述，銜接更流暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-014 | 修改 | 「我仰望請問如來」將「仰諮」生硬拆解，不合漢語祈請語調，改為「我恭敬請問如來」更為自然合宜。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-017 | 修改 | 「那些天神等」帶有未完列舉腔，刪去贅字「等」；「做我歸依的地方」過於直譯口語化，改為「作為我的歸依處」更端正通暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-024 | 修改 | 原譯「蝮蛇蠍子」漏頓號；「離開互相殘害」具翻譯腔，改為「免於互相殘害，彼此以慈心相向」；「離開種種怖畏的事」改為「遠離種種怖畏的事」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-025 | 修改 | 「使他們離開五欲，心沒有染著」翻譯腔明顯（五欲非具體處所），改為「使他們遠離五欲，心無染著」更自然通暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-026 | 修改 | 「願我和那一切眾生」直譯「彼」字生贅詞且帶指示歧義，改為「願我與一切眾生」更自然順口。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-029 | 修改 | 「男女親戚」易被現代讀者誤讀為「男女兩性親戚」，原文「男女」指兒女，改為「兒女和親戚」表意更為明確。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-037 | 修改 | 原文以夾注破折號列舉重罪，原譯全連以逗號致句意斷續散漫，改回破折號使句意結構更緊密好讀。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-038 | 修改 | 「漫漫長夜黑暗」詞意重複且帶修飾贅字，改為「生死煩惱長夜的黑暗」更精準凝鍊。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-039 | 修改 | 「這三種法寶，一切眾生應當……」缺少介詞，語意生硬，補入「在這三種法寶之中」使文意連貫。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
+| 01-045 | 修改 | 「難得的已經能夠得到」略顯直譯拗口，改為「難得的如今已經得到」更自然通暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fsix-paramitas-readability) |
