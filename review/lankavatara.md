@@ -1991,3 +1991,20 @@
 | 04-081 | 修改 | 註列兩義，不能合成獵取狗肉。 明宗泐、如玘《楞伽阿跋多羅寶經註解》卷四下「譚婆，此云食狗肉人，又獵師也」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1789.xml#L7428-L7428) | [#14](https://github.com/steeintw-ai/sutras/pull/14) |
 | 04-083 | 修改 | 承五種十種之別，悉斷的對象為食肉，末偈重申。 劉宋求那跋陀羅譯《楞伽阿跋多羅寶經》卷四「一切種、一切時，開除方便，一切悉斷」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0670.xml#L3315-L3316)；劉宋求那跋陀羅譯《楞伽阿跋多羅寶經》卷四「我悉制斷肉」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0670.xml#L3340-L3343) | [#14](https://github.com/steeintw-ai/sutras/pull/14) |
 | 04-085 | 修改 | 依前段財利排除利他讀法。註只釋羅剎女，刪食人限定。 劉宋求那跋陀羅譯《楞伽阿跋多羅寶經》卷四「為財利故」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T16/T16n0670.xml#L3309-L3309)；明宗泐、如玘《楞伽阿跋多羅寶經註解》卷四下「陀夷尼，此云羅剎女」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1789.xml#L7490-L7490) | [#14](https://github.com/steeintw-ai/sutras/pull/14) |
+
+# 五、易讀性校對結果
+
+只列有改的，和提出來但沒有採用的。
+
+| 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
+| --- | --- | --- | --- |
+| 01-005 | 修改 | 「因此」與「從此」語意連綴重複贅餘，刪去「從此」，行文更俐落流暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-011 | 修改 | 原譯「為他書寫」代詞指涉不明，原文「軾乃為書之」意為為此親筆書寫，改為「親筆書寫」更明確合宜。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-018 | 修改 | 「遊歷過」帶有突兀的完成式語感，改為「遊歷了一切諸佛國土」敘事更自然連貫。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-045 | 修改 | 偈頌第一句句尾放置括號補字「（所以說）」，在韻文中顯得雜冗突兀；刪去贅補，文氣更自然流暢，且嚴格維持行數不變。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-055 | 修改 | 原譯「為最勝子們以……教導他們」句式雜糅、代詞「他們」重複累贅；改為「以『自心所現』的方便來教導所有最勝子」，語意明白俐落。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-066 | 修改 | 原譯「說『常』不思議常」引號標示突兀且語意晦澀，改為「思量推計常與不可思議常」，語意明確通暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-081 | 修改 | 原譯代詞「他們」指涉不明，易被誤認為指代前文的凡夫；明確為「聖賢」，主詞指代清晰。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-090 | 修改 | 「善思念之」譯為「好好思念它」易被現代讀者誤解為感情上的思念牽掛；改為「好好用心思惟」，貼切佛經聽法義旨。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-092 | 修改 | 原譯兩處將「一切性」直譯為「一切有的」，生硬拗口；依審查包譯名表「一切性＝一切事物」統一規範改為「一切事物」，語意通達明確。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
+| 01-094 | 修改 | 「愚夫在上面作出妄想」具直譯翻譯腔且略顯生硬，依原文「愚夫作妄想」改為「愚夫生起妄想」，平順自然，行數維持不變。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Flankavatara-readability) |
