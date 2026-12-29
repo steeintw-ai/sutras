@@ -1029,3 +1029,83 @@
 | 10-045 | 維持 | 穿衣先後及左右均有直接音義依據，維持括注。 唐般若譯《大乘理趣六波羅蜜多經》卷十「解絡掖衣」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5098-L5098)；唐慧琳《一切經音義》卷四十一「先以此衣掩右腋交絡於左肩上然後披著三衣」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T54/T54n2128.xml#L87816-L87817) | [#12](https://github.com/steeintw-ai/sutras/pull/12) |
 | 10-051 | 修改 | 與 04-032、06-012、07-015 同列所施身分，頭、目分指頭和眼睛。已核對十卷所有連寫頭目的原句。 唐般若譯《大乘理趣六波羅蜜多經》卷十「頭目髓腦無所悋惜」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5124)；卷六「能捨一切頭目髓腦」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L2906)；卷七「所捨頭目髓腦手足支節」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L3330) | [#12](https://github.com/steeintw-ai/sutras/pull/12) |
 | 10-061 | 修改 | 接舍利弗答語，阿難仍稱世尊；補出再次囑咐者。 唐般若譯《大乘理趣六波羅蜜多經》卷十「爾時薄伽梵告舍利弗」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5109-L5110)；唐般若譯《大乘理趣六波羅蜜多經》卷十「復告阿難言：「汝當受持讀誦流布此經。」阿難陀言：「唯然，世尊！」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T08/T08n0261.xml#L5186-L5187) | [#12](https://github.com/steeintw-ai/sutras/pull/12) |
+
+
+# 五、易讀性校對結果
+
+只列有改的，和提出來但沒有採用的。
+
+| 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
+| --- | --- | --- | --- |
+| 01-006 | 修改 | 前文自稱「朕」，依對審意見後文統一用「朕」；「再三反覆研讀」改為「反覆研讀」精簡語意，避免主詞混淆與重複。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-014 | 修改 | 「我仰望請問如來」將「仰諮」生硬拆解，不合漢語祈請語調，改為「我恭敬請問如來」更為自然合宜。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-017 | 修改 | 依對審意見將「那些天神等」改為「那些天神等眾」，保留涵蓋天神以外諸眾之意；「做我歸依的地方」改為「作為我的歸依處」更端正通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-024 | 修改 | 原譯「蝮蛇蠍子」漏頓號；「離開互相殘害」具翻譯腔，改為「免於互相殘害，彼此以慈心相向」；「離開種種怖畏的事」改為「遠離種種怖畏的事」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-025 | 修改 | 「使他們離開五欲，心沒有染著」翻譯腔明顯（五欲非具體處所），改為「使他們遠離五欲，心無染著」更自然通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-026 | 修改 | 「願我和那一切眾生」直譯「彼」字生贅詞且帶指示歧義，改為「願我與一切眾生」更自然順口。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-029 | 修改 | 「男女親戚」易被現代讀者誤讀為「男女兩性親戚」，原文「男女」指兒女，改為「兒女和親戚」表意更為明確。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-037 | 修改 | 原文以夾注破折號列舉重罪，原譯全連以逗號致句意斷續散漫，改回破折號使句意結構更緊密好讀。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-038 | 修改 | 「漫漫長夜黑暗」詞意重複且帶修飾贅字，改為「生死煩惱長夜的黑暗」更精準凝鍊。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-039 | 修改 | 「這三種法寶，一切眾生應當……」缺少介詞，語意生硬，補入「在這三種法寶之中」使文意連貫。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-045 | 修改 | 「難得的已經能夠得到」略顯直譯拗口，改為「難得的如今已經得到」更自然通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 01-046 | 維持 | 曾提請查證經意是否應為怨親未從我得益；經校訂 AI 與對審 AI 查證註疏無定論，依規則保留現行譯文，不在易讀性校對中更換主詞。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-019 | 修改 | 「如果說來」極易被讀者誤讀為口語連詞「說來／說起」，在「來」與「去」加上引號標明所指概念，句意更加明確。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-020 | 修改 | 依對審意見將「是為了樂意修習……也為了使」改為「會樂意修習而得到安樂，也想使大乘法增長廣大」，句意順暢自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-024 | 修改 | 「非常願意樂意」同義疊床架屋，刪去贅詞改為「非常樂意聽聞」更自然簡練。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-034 | 修改 | 原譯在「如果」假設句中途誤斷為句號，改為逗號並補入「那麼」，使全句結構完整連貫。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-035 | 修改 | 依對審意見與 02-050、02-053 統一用詞，將生硬的「洗除一切障礙災難」改為「消除一切障礙災難」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-049 | 修改 | 依對審意見與同卷用詞統一，將生硬的「洗除障礙災難」改為「消除障礙災難」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-050 | 修改 | 「作他們的守護」具直譯腔，改為「常常守護他們」更自然流暢；「洗除災難」生硬，改為「消除障礙災難」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-053 | 修改 | 「作他們的守護」具翻譯腔，改為「常常守護他們以及他們所住的國土」；「洗除」改為「消除」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-059 | 修改 | 原譯將佛經固定四字成語「等無有異」（平等無別）之「等」誤譯為列舉詞「等等（等一樣）」，改為「平等而無差別」更精確通達。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-094 | 修改 | 「當……剛說完」略帶翻譯腔，刪除句首贅字「當」，並將「全都被摧毀滅除」精簡為「便全被摧滅」，文字更為俐落。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-097 | 修改 | 依對審意見與同卷用詞統一，將「洗除一切災難、苦厄」改為「消除一切災難、苦厄」。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-103 | 修改 | 原譯將列舉災難全用逗號串接致層次散漫，依原文改回破折號夾注，語意結構更明晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-104 | 修改 | 依對審意見將反詰第二動作成雙否定，改為「怎麼能在他們貧苦時不去救濟、不讓他們歡喜，反而想要退回？」，反詰語氣明確無歧義。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 02-108 | 修改 | 反詰問句「何必受苦呢」原譯誤作句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-023 | 修改 | 「漫漫長夜的黑暗中」疊字贅飾，精簡為「生死長夜的黑暗中」，文氣更為凝鍊。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-024 | 維持 | 曾提議將天神臨終自哀改為單數「我」，對審 AI 指出原文特用「我等」可能兼指悲哭天女，保留複數「我們」之經意，維持原譯。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 03-034 | 修改 | 「安置在涅槃無上解脫」結尾懸空缺少處所詞，補入「之處」使句意完整自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-021 | 修改 | 原譯將「法施之者」譯為「法施的人」，致使「人」與「財施」對比不稱，調整為「行法施勝過財施」文意更加對稱明晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-026 | 修改 | 原譯「安置在無比清淨的涅槃」句末缺少處所詞，補入「之處」使句意結構完整。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-033 | 修改 | 原譯「準備七聖財」略帶現代口語色彩，依原文字義改為「具備七聖財」更精確合度。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-038 | 修改 | 依校訂與對審意見將「亦不」之否定範疇釐清，明寫「也不會說」，避免被誤讀為實際說出厭退之語。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-041 | 修改 | 反詰問句結尾誤作句號，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 04-057 | 修改 | 「迅速得到成就」冗贅生硬，精簡為「迅速成就」更自然流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-008 | 修改 | 反詰問句「何況……呢」原譯誤以句號結尾，語氣不順，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-011 | 修改 | 反詰問句「何況……」結尾誤以句號收結，補入語助詞「呢」並改為問號，使語氣完足自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-015 | 修改 | 依對審意見改為逗號連接並修為「捨離對他們瞋恚傷害的心」，使上下文「云何今日乃發是心」自然承接且全句通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-021 | 修改 | 反詰句「何況得見」原譯誤作句號結尾，修正為問號；並確認保留結尾「慈氏！應當知道，這就叫做離開偷盜業的四種果報。」白話無誤。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-028 | 修改 | 反詰句「怎麼能侵奪呢」原譯誤以句號結尾，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-035 | 修改 | 原譯直譯「故」字作「因為不用五欲的利斧砍壞它」，因果語氣倒置且生硬拗口；改為「不讓五欲的利斧砍壞它」，語意精確自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 05-039 | 修改 | 反詰問句結尾誤以句號收結，修正為問號；「那地」略帶直譯生硬感，改為「那處地方」更為流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-007 | 修改 | 刪去生硬贅字「的」，改為「如果違犯，就獲得大重罪」，句意簡潔流暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-022 | 修改 | 反詰問句結尾誤作句號收結，補入語助詞「呢」並改為問號，語氣完整自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-024 | 修改 | 「對那罵的人」直譯生硬粗疏，改為「對那辱罵的人」，文氣通達自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-028 | 修改 | 「聽到罵」文字粗糙，改為「聽到辱罵不生瞋恨，面對讚譽也不歡喜」，語意通暢對稱。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-059 | 修改 | 原譯將經典常見讚歎詞「得未曾有」直譯為「我從來沒有得到過」，將神變事誤當作個人獲取物，語意生硬乖隔；改為「真是前所未有」，貼合語境。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 06-060 | 修改 | 反詰問句「何況是這個法會呢」結尾誤以句號收結，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 07-011 | 修改 | 反詰問句結尾誤以句號收結，修正為問號。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 07-012 | 修改 | 反詰問句結尾補入「呢」並改為問號；依對審意見調整為「常常被懈怠鬼拘縛，身心受到迷惑擾亂」，被動主客分明，語意自然通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 07-021 | 修改 | 原文「於諸世間」為處所範疇，原譯直譯為「對於種種世間」使句首介詞懸空失當，改為「在諸世間中」文意精確通順。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 07-022 | 修改 | 依對審意見刪除擅加之因果連詞「因為」，並以分號銜接修為「成就佛頂上的肉髻之相；有這樣的功德，沒有人或天神能看見佛頂」，語意承轉清晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 07-028 | 修改 | 原譯將破折號夾注全改為逗號致層次散漫，依原文與全經通例恢復破折號，語意結構更為清晰整飭。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 07-029 | 修改 | 「正在生死之中，救拔他們出來」語意不連貫且帶歧義，改為「在生死之中將他們救拔出來」，文意明確通達。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-009 | 修改 | 反詰句「何況……」原譯誤以句號收結，補入語助詞「呢」並改為問號，使反詰語氣完整自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-012 | 修改 | 反詰句「況汝昔願而不依行」原譯作平鋪直敘且漏問號，調整為「何況你從前發的誓願，怎能不依照實行呢？」，反詰語意明確；「安置在無上大般涅槃」句末補入處所詞「之處」，句意結構完整。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-016 | 修改 | 依對審與校訂意見調整：在「其心」後斷句，補字放括號「（若）」，作「應當用十六種三摩地印來辨別自己的心。在剎那之中（若）有少許動念，應當觀察，用正智的鉤子牽制，使它止住，精勤不息，修行靜慮波羅蜜多」，語意承轉清晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-018 | 修改 | 原譯將「燒炙」譯作「燒烤」帶有現代烹飪幽默聯想，語境極不相稱；改為「灼燒眾生」，莊嚴貼合經意。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-019 | 修改 | 反詰句「況親近之」原譯誤以句號收結，補入「呢？」並刪去冗贅詞「是」，語氣更為俐落通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-028 | 修改 | 原譯「使他們圓滿」有指代歧義，依對審與校訂意見調整為「以善巧方便使這些全都圓滿」，避免「他們」指代不清，語意精準。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-030 | 修改 | 原譯「這些菩薩都如實知道」將狀語「如是」誤作定語修飾菩薩，產生「這些菩薩」之指代混淆；改為「對此，菩薩都如實知道」，表意正確通達。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-040 | 修改 | 原譯將「異相」（殊異/特別之兆）直譯為「不同的徵兆」，語意模糊不知與何者不同；改為「特別的徵兆」，通順貼切。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 08-043 | 修改 | 疑問句「頗有譬喻得宣說者」原譯以逗號收結致語氣平滯，改為「是否有譬喻可以宣說呢？願為我們開示。」，問句語氣完整鮮明。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 09-006 | 修改 | 原譯「能忍受低下惡劣的人輕慢」文法缺漏且生硬，調整為「能忍受下劣之人的輕慢」，語意完整通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 09-009 | 修改 | 依對審意見避免將「其心」限定為大眾或菩薩，改為「使內心喜悅快樂」，不指定受者，語意包容通暢。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 09-010 | 修改 | 原譯「極為懷著憐憫」語法生硬拗口，修正為「深懷憐憫」，文氣流暢自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 09-026 | 修改 | 「現在前」指顯現在前（現前），非肉眼見物；原譯作「現在眼前的時候」易生誤解，改為「顯現在前的時候」，更為精確通達。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 09-032 | 修改 | 原譯「不再能堪任」語意模糊，改為「便不再能有所作為」與前句呼應；並依對審意見以分號隔開譬喻與本意，避免「修行種種度」被誤讀為命根之句。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 10-026 | 修改 | 原譯將「貪愛滅」（滅諦）生硬拆為動詞片語「貪愛滅了」且「既然」未完，改為「貪愛之滅本性是空」，四諦結構整飭明晰。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 10-038 | 修改 | 原譯將「無二無別」直譯為「不是二、沒有差別」略顯突兀且帶翻譯腔，修正為慣用語「無二無別」，行文自然合度。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 10-046 | 修改 | 原譯「向右繞行，恭敬，作種種供養」標點過碎，連為「向右繞行，恭敬作種種供養」，文氣流暢自然。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
+| 10-050 | 修改 | 反詰句「何況……呢」原譯誤以句號收結，語氣平滯，依全經通例修正為問號，語意鮮明完整。 | [#16](https://github.com/steeintw-ai/sutras/pull/16) |
