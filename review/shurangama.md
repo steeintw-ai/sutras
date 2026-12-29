@@ -1324,3 +1324,23 @@
 | 10-033 | 修改 | 身非念倫與何因連作反問。第四妄想承髮長容皺等行陰遷流，諸行是主詞，念念表相續，不能重讀念字。 宋子璿《首楞嚴義疏注經》卷十之二「初三句反質，若非想類何以隨念」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1799.xml#L13156-L13157)；唐般剌蜜帝譯《楞嚴經》卷十「則汝諸行念念不停」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T19/T19n0945.xml#L4844-L4844)；明真鑑《楞嚴經正脉疏》卷十「此遷流之行陰」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22214-L22215) | [經意 PR](https://github.com/steeintw-ai/sutras/pull/15) |
 | 10-034 | 無定論 | 子璿從行陰合歸識陰說，真鑑分有入與無入兩層。原譯未限定，保留。 宋子璿《首楞嚴義疏注經》卷十之二「湛前行陰，合歸識陰」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1799.xml#L13226-L13226)；明真鑑《楞嚴經正脉疏》卷十「識陰中以有入為湛入」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22315-L22315)；明真鑑《楞嚴經正脉疏》卷十「以無入為合湛」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22317-L22317) | [經意 PR](https://github.com/steeintw-ai/sutras/pull/15) |
 | 10-037 | 維持 | 子璿明釋大乘十重。真鑑另疑十惡而自言無據。保留音譯及重戒通釋，不列具體戒目。 宋子璿《首楞嚴義疏注經》卷十之二「小乘四棄、大乘十重」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1799.xml#L13293-L13293)；明真鑑《楞嚴經正脉疏》卷十「十波羅夷或即十惡，未見的據」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22434-L22434) | [經意 PR](https://github.com/steeintw-ai/sutras/pull/15) |
+
+
+# 五、易讀性校對結果
+
+只列有改的，和提出來但沒有採用的。
+
+| 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
+| --- | --- | --- | --- |
+| 01-017 | 修改 | 原譯「渴慕仰望」將「仰」直譯為物理上的仰首觀看，改為「渴切仰慕」更貼切向慕聖德之意。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-022 | 修改 | 原譯漏譯「縱觀」讓步語氣，且末句「像這樣，識心……」生硬；改為「縱看……這樣看來，識心……」，語脈通暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-030 | 修改 | 原譯反詰句「卻看見堂外的呢？」句末缺少名詞懸空；補入「景物」，文意完整。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-036 | 修改 | 原譯「心能分別知道嗎？」詞意堆疊贅餘；刪去「知道」，句式更洗鍊。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-046 | 修改 | 原譯「你的身體就應該不是能覺的了」具翻譯腔；改為「你的身體理應就沒有知覺了」，流暢自然。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-047 | 修改 | 原譯同句重複兩次「隨著」；改為「隨其相合之處，心便隨之存在」，自然順暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-048 | 修改 | 同 01-047，引述消除同句重複的「隨著」，前後譯文統一。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-050 | 修改 | 同 01-047 與 01-048，統一消除重複的「隨著」，行文更俐落。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-079 | 修改 | 原譯「老實告訴你」略帶現代口語說教感，改為「如實告訴你」；「成就你的看見」直譯生硬，改為「產生你的看見」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-080 | 修改 | 同 01-079，修正「成就你的看見」之生硬譯法，改為「產生我的看見」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-088 | 修改 | 原譯「塵埃的質體搖動」生硬突兀；改為「微塵搖動」，語意清晰自然。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-098 | 修改 | 原譯「頭自然搖動」易被誤讀為「自然而然搖動」；依上下文一致性改為「頭自己搖動」，指涉明確。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
