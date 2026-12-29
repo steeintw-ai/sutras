@@ -1332,15 +1332,15 @@
 
 | 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
 | --- | --- | --- | --- |
-| 01-017 | 修改 | 原譯「渴慕仰望」將「仰」直譯為物理上的仰首觀看，改為「渴切仰慕」更貼切向慕聖德之意。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-022 | 修改 | 原譯漏譯「縱觀」讓步語氣，且末句「像這樣，識心……」生硬；改為「縱看……這樣看來，識心……」，語脈通暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-030 | 修改 | 原譯反詰句「卻看見堂外的呢？」句末缺少名詞懸空；補入「景物」，文意完整。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-036 | 修改 | 原譯「心能分別知道嗎？」詞意堆疊贅餘；刪去「知道」，句式更洗鍊。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-046 | 修改 | 原譯「你的身體就應該不是能覺的了」具翻譯腔；改為「你的身體理應就沒有知覺了」，流暢自然。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-047 | 修改 | 原譯同句重複兩次「隨著」；改為「隨其相合之處，心便隨之存在」，自然順暢。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-048 | 修改 | 同 01-047，引述消除同句重複的「隨著」，前後譯文統一。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-050 | 修改 | 同 01-047 與 01-048，統一消除重複的「隨著」，行文更俐落。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-079 | 修改 | 原譯「老實告訴你」略帶現代口語說教感，改為「如實告訴你」；「成就你的看見」直譯生硬，改為「產生你的看見」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-080 | 修改 | 同 01-079，修正「成就你的看見」之生硬譯法，改為「產生我的看見」。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-088 | 修改 | 原譯「塵埃的質體搖動」生硬突兀；改為「微塵搖動」，語意清晰自然。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
-| 01-098 | 修改 | 原譯「頭自然搖動」易被誤讀為「自然而然搖動」；依上下文一致性改為「頭自己搖動」，指涉明確。 | [對審](https://github.com/steeintw-ai/sutras/pulls?q=head%3Areview%2Fshurangama-readability) |
+| 01-017 | 修改 | 原譯「渴慕仰望」將「仰」直譯為物理上的仰首觀看，改為「渴切仰慕」更貼切向慕聖德之意。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-022 | 修改 | 原譯漏譯「縱觀」讓步語氣，且末句「像這樣，識心……」生硬；改為「縱看……這樣看來，識心……」，語脈通暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-030 | 修改 | 原譯反詰句「卻看見堂外的呢？」句末缺少名詞懸空；補入「景物」，文意完整。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-036 | 修改 | 原譯「心能分別知道嗎？」詞意堆疊贅餘；刪去「知道」，句式更洗鍊。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-046 | 修改 | 原譯「你的身體就應該不是能覺的了」具翻譯腔；改為「你的身體理應就沒有知覺了」，流暢自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-047 | 修改 | 原譯同句重複兩次「隨著」；改為「隨其相合之處，心便隨之存在」，自然順暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-048 | 修改 | 同 01-047，引述消除同句重複的「隨著」，前後譯文統一。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-050 | 修改 | 同 01-047 與 01-048，統一消除重複的「隨著」，行文更俐落。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-079 | 修改 | 原譯「老實告訴你」略帶現代口語說教感，改為「如實告訴你」；「成就你的看見」直譯生硬，改為「產生你的看見」。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-080 | 修改 | 同 01-079，修正「成就你的看見」之生硬譯法，改為「產生我的看見」。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-088 | 修改 | 原譯「塵埃的質體搖動」生硬突兀；改為「微塵搖動」，語意清晰自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-098 | 修改 | 原譯「頭自然搖動」易被誤讀為「自然而然搖動」；依上下文一致性改為「頭自己搖動」，指涉明確。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
