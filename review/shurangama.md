@@ -1325,7 +1325,6 @@
 | 10-034 | 無定論 | 子璿從行陰合歸識陰說，真鑑分有入與無入兩層。原譯未限定，保留。 宋子璿《首楞嚴義疏注經》卷十之二「湛前行陰，合歸識陰」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1799.xml#L13226-L13226)；明真鑑《楞嚴經正脉疏》卷十「識陰中以有入為湛入」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22315-L22315)；明真鑑《楞嚴經正脉疏》卷十「以無入為合湛」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22317-L22317) | [經意 PR](https://github.com/steeintw-ai/sutras/pull/15) |
 | 10-037 | 維持 | 子璿明釋大乘十重。真鑑另疑十惡而自言無據。保留音譯及重戒通釋，不列具體戒目。 宋子璿《首楞嚴義疏注經》卷十之二「小乘四棄、大乘十重」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/T/T39/T39n1799.xml#L13293-L13293)；明真鑑《楞嚴經正脉疏》卷十「十波羅夷或即十惡，未見的據」[已查到](https://github.com/cbeta-org/xml-p5/blob/7a838f655fbcc8232caccf9c155857e658452779/X/X12/X12n0275.xml#L22434-L22434) | [經意 PR](https://github.com/steeintw-ai/sutras/pull/15) |
 
-
 # 五、易讀性校對結果
 
 只列有改的，和提出來但沒有採用的。
@@ -1333,14 +1332,22 @@
 | 段落 | 結果 | 哪裡不好讀、怎麼處理 | PR |
 | --- | --- | --- | --- |
 | 01-017 | 修改 | 原譯「渴慕仰望」將「仰」直譯為物理上的仰首觀看，改為「渴切仰慕」更貼切向慕聖德之意。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-022 | 修改 | 原譯漏譯「縱觀」讓步語氣，且末句「像這樣，識心……」生硬；改為「縱看……這樣看來，識心……」，語脈通暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-022 | 修改 | 原譯漏譯「縱觀」讓步語氣，且末句生硬；依對審建議改為「就算看如來那青蓮花般的眼睛，也是在佛的臉上……這樣看來，識心……」，語脈通暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 01-030 | 修改 | 原譯反詰句「卻看見堂外的呢？」句末缺少名詞懸空；補入「景物」，文意完整。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 01-036 | 修改 | 原譯「心能分別知道嗎？」詞意堆疊贅餘；刪去「知道」，句式更洗鍊。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-046 | 修改 | 原譯「你的身體就應該不是能覺的了」具翻譯腔；改為「你的身體理應就沒有知覺了」，流暢自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-047 | 修改 | 原譯同句重複兩次「隨著」；改為「隨其相合之處，心便隨之存在」，自然順暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-048 | 修改 | 同 01-047，引述消除同句重複的「隨著」，前後譯文統一。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-050 | 修改 | 同 01-047 與 01-048，統一消除重複的「隨著」，行文更俐落。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-079 | 修改 | 原譯「老實告訴你」略帶現代口語說教感，改為「如實告訴你」；「成就你的看見」直譯生硬，改為「產生你的看見」。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-080 | 修改 | 同 01-079，修正「成就你的看見」之生硬譯法，改為「產生我的看見」。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 01-088 | 修改 | 原譯「塵埃的質體搖動」生硬突兀；改為「微塵搖動」，語意清晰自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-046 | 修改 | 原譯「你的身體就應該不是能覺的了」具翻譯腔；改為「你的身體照理就沒有知覺了」，流暢自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-047 | 修改 | 原譯同句重複兩次「隨著」；依對審建議改為「心和什麼境界相合，就在那裡存在；它也不在內、外、中間這三個地方。」，自然順暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-048 | 修改 | 同 01-047，依對審建議改為「由於法生起，種種心便生起；心和什麼境界相合，就在那裡存在」，前後統一。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-050 | 修改 | 同 01-047 與 01-048，依對審建議改為「說『心和什麼境界相合，就在那裡存在』，沒有這種道理。」，行文俐落。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-079 | 修改 | 原譯「老實告訴你」略帶現代口語說教感，改為「如實告訴你」；依對審建議改為「就不能成為你的看見」，與前句「就不能成為我的拳頭」對齊。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-080 | 修改 | 同 01-079，依對審建議改為「就不能成為我的看見」。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 01-088 | 修改 | 原譯「塵埃的質體搖動」生硬突兀；依對審建議改為「塵埃搖動，虛空卻寂然不動」，語意清晰自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 01-098 | 修改 | 原譯「頭自然搖動」易被誤讀為「自然而然搖動」；依上下文一致性改為「頭自己搖動」，指涉明確。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-012 | 修改 | 原譯「十歲初時」非自然中文，改為「十歲時」，通順明白。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-013 | 修改 | 原譯「領悟知道自己會滅亡」詞意堆疊贅餘，改為「領悟到自己會滅亡」，更為洗鍊。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-035 | 修改 | 段首消除同句重複的「現在」；原譯「哪個是我的本體」主詞混淆（讀者易誤指佛），改為「哪個是你自己的本體」，指稱明確。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-038 | 修改 | 原譯「如果看見的必定是我的真性」易被誤讀為所見客體，改為「如果這能見的必定是我的真性」，消除歧義。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-039 | 修改 | 原譯「現在你面前」缺少「顯」字易被誤讀為時間副詞，改為「顯現在你面前」，意思完整。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-046 | 修改 | 原譯「就應該沒有什麼看得見」語法生硬模糊，改為「就應該一無所見」，明白曉暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-051 | 修改 | 原譯推論句句末誤用問號，改為分號「看不見黑暗；如果以虛空為自體，就應該看不見阻塞。」，句意連貫。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 02-073 | 修改 | 原譯「像這酸的說法」易被誤解為諷刺性說辭，改為「像這談說酸梅」，語意清晰。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
