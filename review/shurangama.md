@@ -1387,11 +1387,11 @@
 | 07-045 | 修改 | 依對審建議對齊前後段句式，改為「像水母等借蝦作為眼睛的，這一類充塞其中」，流暢自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 08-003 | 修改 | 依對審與校訂 AI 查證定案，補入括號「（本來）」並改為「就像要除去（本來）潔淨的容器裡的毒蜜，得用種種熱水，加上灰和香來洗滌容器，然後才能貯存甘露」，既除語意矛盾又契合註疏本來元淨之意。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 08-022 | 修改 | 依對審建議消除副詞贅疊，改為「一切眾生，其實本來就真實清淨」，文氣俐落自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 09-008 | 修改 | 原譯「不能知道看見」帶直譯腔且並列生硬，改為「只能欽敬聽聞，無法親知親見」，流暢明白。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 09-008 | 修改 | 原譯「不能知道看見」帶直譯腔；依對審建議改為「只能聽說而心生敬仰，卻不能知道，也看不見」，流暢明白。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 09-015 | 修改 | 原譯「用咒咒你」兩字連用疊字拗口，改為「對你下咒」，流暢自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 09-019 | 修改 | 原譯「精魄輪流，互相分離又合成」以逗號隔開「輪流」顯得語意未全且贅餘，改為「精魄交替離合」，文氣俐落典雅。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 09-019 | 修改 | 原譯以逗號隔開「輪流」顯得語意未全；依對審建議改為「這叫做精魄之間輪流分離又結合，成就善的種子」，通順切合註疏。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 09-023 | 修改 | 原譯以代詞「它」代指修行者的身體帶翻譯腔，改為「不能燒傷身體，縱使割他的肉」，文意合度自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
 | 09-024 | 修改 | 原譯「得到沒有障礙」為典型逐字直譯翻譯腔，改為「都能毫無障礙」，曉暢通順。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 09-032 | 修改 | 原譯「疑心自己就是」易被誤讀為自我懷疑，與下文自誇得少為足矛盾，改為「暗自以為自己就是」，指涉清晰。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 09-046 | 修改 | 原譯「知道苗頭」略嫌俚俗，改為「知道由來」，語意精準典雅。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
-| 09-049 | 修改 | 原譯「承受他的欲的人」語法生硬帶翻譯腔，改為「接受他行欲的人」，語意明確通暢。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 09-032 | 修改 | 原譯「疑心自己就是」易被誤讀；依對審建議改為「心裡已經覺得自己好像就是盧舍那佛」，語氣合度自然。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 09-046 | 維持 | 原提出改為「知道由來」，依對審意見維持原譯「知道苗頭」以符「肇」為心念初萌之開端義。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
+| 09-049 | 修改 | 原譯「承受他的欲的人」語法生硬；依對審建議改為「承受他貪欲的人，也得到空的心」，指涉清晰明確。 | [#18](https://github.com/steeintw-ai/sutras/pull/18) |
